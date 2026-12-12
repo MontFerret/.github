@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Ferret Lab product icon</title>
+  <rect id="tile" width="64" height="64" rx="16" fill="#8F70E4"/>
+  <g id="flask">
+    <path fill="#FFFFFF" d="M26.5 18 C23.5 17.5 23.5 13.5 26.5 13.5 H37.5 C40.5 13.5 40.5 17.5 37.5 18 V28 L48.5 44 C50.5 47 49 50.5 45 50.5 H19 C15 50.5 13.5 47 15.5 44 L26.5 28 Z"/>
+    <g id="bubbles" fill="#8F70E4">
+      <circle cx="28" cy="42" r="3.25"/>
+      <circle cx="36" cy="35.5" r="2.25"/>
+    </g>
+  </g>
+</svg>

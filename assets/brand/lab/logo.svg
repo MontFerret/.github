@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 688" width="688" height="688">
+  <title>Ferret Lab head with a flask badge</title>
+  <g id="lab-logo" fill="#FFFFFF" stroke="#4B4199" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <g id="head">
+      <g id="ears">
+        <path stroke-width="12" d="M105 229 C63 141 74 63 137 63 Q181 63 228 98 M592 240 C639 158 632 76 566 76 Q525 76 478 108"/>
+        <path fill="#DBCEE6" stroke="#B7AAD3" stroke-width="8.5" d="M134 189 C104 119 121 80 183 123 M565 192 C594 118 572 97 517 132"/>
+      </g>
+      <path id="cheeks" stroke="none" d="M178 490 C285 542 452 539 558 454 V408 H178 Z"/>
+      <path id="fur" stroke-width="12" d="M178 490 C110 458 78 390 78 312 C78 179 189 77 323 67 C334 46 354 31 377 31 C399 31 381 51 366 68 C399 46 434 47 406 74 C534 96 612 196 612 312 C612 367 594 413 558 454"/>
+      <g id="whiskers" fill="none">
+        <path d="M167 402 Q100 392 42 438 M173 433 Q115 448 81 492"/>
+        <path d="M525 402 Q593 393 648 439"/>
+      </g>
+      <g id="muzzle">
+        <path fill="none" d="M343 399 V419 C343 450 299 455 281 428 M343 419 C343 450 387 455 405 428"/>
+        <path fill="#EAC3DC" d="M310 359 C304 379 323 400 343 400 C365 400 381 379 375 359 Q343 342 310 359 Z"/>
+        <ellipse stroke="none" cx="350" cy="367" rx="10" ry="5"/>
+      </g>
+      <g id="safety-goggles">
+        <path id="strap" fill="#4B4199" stroke="none" d="M74 276 H125 V298 H74 Q68 298 68 292 V282 Q68 276 74 276 M565 276 H616 Q622 276 622 282 V292 Q622 298 616 298 H565 Z"/>
+        <path id="lens" fill="#E1D8FC" d="M118 297 C118 240 161 218 218 218 C272 218 299 226 344 226 C390 226 416 217 473 217 C533 217 571 246 571 297 C571 353 531 390 471 390 C415 390 384 350 343 350 C302 350 272 389 220 389 C161 389 118 352 118 297 Z"/>
+        <path id="reflection" fill="none" stroke="#FFFFFF" stroke-width="9" d="M163 255 Q179 243 201 240"/>
+      </g>
+      <g id="expression">
+        <path id="brows" fill="none" d="M207 267 Q224 256 242 266 M445 266 Q463 256 481 268"/>
+        <g id="eyes" stroke="none">
+          <g fill="#4B4199">
+            <ellipse cx="228" cy="325" rx="25.5" ry="33.5"/>
+            <ellipse cx="459.5" cy="325" rx="25.5" ry="33.5"/>
+          </g>
+          <path fill="#544C9F" d="M211 350 Q228 332 245 350 Q228 367 211 350 M442.5 350 Q459.5 332 476.5 350 Q459.5 367 442.5 350"/>
+          <circle cx="234" cy="311" r="10"/>
+          <circle cx="459.5" cy="311" r="10"/>
+        </g>
+      </g>
+    </g>
+    <g id="flask-badge">
+      <circle fill="#E1D8FC" cx="519" cy="553" r="106"/>
+      <path id="flask" d="M499 497 C489 496 489 480 500 480 H538 C549 480 549 496 539 497 V533 L573 593 C580 606 573 618 559 618 H479 C465 618 458 606 465 593 L499 533 Z"/>
+      <g id="solution" stroke="none">
+        <path fill="#8F70E4" d="M497 562 Q515 566 541 562 L561 597 Q565 605 556 605 H482 Q473 605 477 597 Z"/>
+        <circle cx="506" cy="585" r="6.5"/>
+        <circle cx="529" cy="577" r="5"/>
+      </g>
+    </g>
+  </g>
+</svg>

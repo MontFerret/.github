@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" width="44" height="44">
+  <title>Ferret Lab monochrome flask</title>
+  <path id="flask" fill="currentColor" fill-rule="evenodd"
+        d="M16.5 8 C13.5 7.5 13.5 3.5 16.5 3.5 H27.5 C30.5 3.5 30.5 7.5 27.5 8 V18 L38.5 34 C40.5 37 39 40.5 35 40.5 H9 C5 40.5 3.5 37 5.5 34 L16.5 18 Z
+           M14.75 32 A3.25 3.25 0 1 0 21.25 32 A3.25 3.25 0 1 0 14.75 32 Z
+           M23.75 25.5 A2.25 2.25 0 1 0 28.25 25.5 A2.25 2.25 0 1 0 23.75 25.5 Z"/>
+</svg>

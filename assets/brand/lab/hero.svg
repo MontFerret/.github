@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 880" width="960" height="880">
+  <title>Ferret Lab scientist stirring a beaker at the workbench</title>
+  <g id="experiment" fill="#FFFFFF" stroke="#4B4199" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path id="workbench" d="M28 835 H932" stroke-width="10"/>
+    <g id="scientist">
+      <g id="lab-coat">
+        <path id="torso" d="M319 835 L330 719 L318 522 L688 520 C757 545 802 634 812 702 L832 762 L783 835 Z"/>
+        <path id="raised-sleeve" d="M398 694 C377 733 342 766 309 766 C264 766 261 750 261 706 V651 C261 604 268 570 322 538"/>
+        <path id="sleeve-fold" fill="none" d="M283 632 Q308 607 337 597"/>
+        <path id="lapel" fill="none" d="M718 545 L674 630 L640 633 L655 667 L609 693 M610 572 Q587 597 567 627"/>
+        <path id="lowered-sleeve" fill="none" d="M663 716 L716 690 M691 834 Q729 828 754 812"/>
+      </g>
+
+      <g id="head">
+        <g id="ears">
+          <path stroke-width="12" d="M242 254 C197 163 212 69 287 69 Q331 69 383 109 M805 265 C864 159 843 72 775 72 Q729 72 680 109"/>
+          <path fill="#DBCEE6" stroke="#B7AAD3" d="M273 211 C244 129 263 85 338 134 M777 211 C805 127 782 88 717 132"/>
+        </g>
+        <path id="fur" stroke-width="12" d="M354 549 C265 518 221 437 221 344 C221 192 356 74 501 69 C512 47 538 29 564 29 C595 29 570 51 551 69 C592 43 644 51 595 76 C724 88 834 207 834 340 C834 432 793 504 718 545"/>
+        <path id="chin" d="M718 545 Q682 564 617 572 Q608 573 593 594 Q526 607 461 593"/>
+        <g id="whiskers" fill="none">
+          <path d="M317 443 Q244 431 185 482 M325 475 Q266 489 231 528"/>
+          <path d="M732 444 Q808 432 872 484 M723 477 Q783 493 821 538"/>
+        </g>
+        <g id="muzzle">
+          <path fill="none" d="M523 436 V461 C523 495 471 499 453 469 M523 461 C523 495 574 499 593 469"/>
+          <path fill="#EAC3DC" d="M486 393 C480 414 498 438 523 438 C547 438 565 414 558 393 Q523 374 486 393 Z"/>
+          <ellipse stroke="none" cx="531" cy="402" rx="11" ry="5.5"/>
+        </g>
+        <g id="safety-goggles">
+          <path id="strap" fill="#4B4199" stroke="none" d="M214 302 H274 V327 H214 Q208 327 208 321 V308 Q208 302 214 302 M779 302 H841 Q847 302 847 308 V321 Q847 327 841 327 H779 Z"/>
+          <path id="lens" fill="#E1D8FC" stroke-width="11" d="M266 321 C266 261 314 236 385 236 C440 236 472 247 525 247 C579 247 607 235 665 235 C738 235 786 262 786 321 C786 386 738 429 669 429 C605 429 568 383 523 383 C476 383 446 428 378 428 C312 428 266 384 266 321 Z"/>
+          <path id="reflection" fill="none" stroke="#FFFFFF" d="M316 276 Q333 265 359 261"/>
+        </g>
+        <g id="expression">
+          <path id="brows" fill="none" stroke-width="11" d="M368 292 Q386 281 406 291 M641 291 Q660 281 681 293"/>
+          <g id="eyes" stroke="none">
+            <g fill="#4B4199">
+              <ellipse cx="390.5" cy="356.5" rx="28.5" ry="37"/>
+              <ellipse cx="657.5" cy="357.5" rx="28.5" ry="37"/>
+            </g>
+            <path fill="#544C9F" d="M371.5 384 Q390.5 364 409.5 384 Q390.5 403 371.5 384 M638.5 385 Q657.5 365 676.5 385 Q657.5 404 638.5 385"/>
+            <circle cx="397" cy="341" r="11"/>
+            <circle cx="657" cy="342" r="11"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <g id="test-tube-rack">
+      <g id="frame">
+        <path stroke-width="10" d="M63 649 V804 M279 649 V804"/>
+        <path fill="#E1D8FC" d="M50 835 V809 Q50 803 56 803 H284 Q290 803 290 809 V835 Z"/>
+      </g>
+      <g id="left-test-tube">
+        <path d="M94 559 V770 A27 27 0 0 0 148 770 V559 Z"/>
+        <rect x="86" y="545" width="70" height="19" rx="9.5"/>
+        <path fill="#B49AF4" stroke="none" d="M106 632 H136 V770 A15 15 0 0 1 106 770 Z"/>
+      </g>
+      <g id="right-test-tube">
+        <path d="M190 559 V770 A27 27 0 0 0 244 770 V559 Z"/>
+        <rect x="182" y="545" width="70" height="19" rx="9.5"/>
+        <path fill="#B49AF4" stroke="none" d="M202 632 H232 V770 A15 15 0 0 1 202 770 Z"/>
+      </g>
+      <path id="front-rail" stroke-width="13" d="M50 664 H291"/>
+    </g>
+
+    <g id="round-bottom-flask">
+      <path id="flask-glass" d="M812 583 V689 C778 699 757 731 757 767 C757 802 783 835 812 835 H862 C890 835 917 802 917 767 C917 730 895 699 864 689 V583 Z"/>
+      <rect id="flask-rim" x="802" y="571" width="72" height="19" rx="9.5"/>
+      <g id="flask-solution" stroke="none">
+        <path fill="#B49AF4" d="M774 751 Q838 753 900 751 C909 785 886 822 853 822 H820 C787 822 766 784 774 751 Z"/>
+        <circle fill="#B49AF4" cx="844" cy="725" r="10"/>
+        <circle cx="810" cy="780" r="9.5"/>
+        <circle cx="861" cy="774" r="4.5"/>
+        <circle cx="836" cy="800" r="4.5"/>
+      </g>
+    </g>
+
+    <g id="mixing">
+      <path id="beaker-glass" d="M450 645 C499 642 569 642 608 646 C622 648 625 660 610 670 V817 C610 839 591 851 522 851 C455 851 435 840 435 817 V681"/>
+      <path id="graduation" d="M558 704 L591 701" stroke-width="8"/>
+      <path id="stirring-rod" fill="#E1D8FC" d="M353 509 C348 500 361 493 366 501 L517 741 L502 745 Z"/>
+      <g id="beaker-solution" stroke="none">
+        <path fill="#B49AF4" d="M449 732 Q525 735 596 732 V816 Q596 837 522 837 Q449 837 449 816 Z"/>
+        <circle cx="487" cy="763" r="7"/>
+        <circle cx="556" cy="764" r="10"/>
+        <circle cx="531" cy="797" r="7.5"/>
+      </g>
+      <path id="beaker-lip" fill="none" d="M448 684 C424 682 424 662 435 663 Q514 676 595 666"/>
+      <g id="stirring-paw">
+        <path d="M398 694 C359 694 328 667 328 627 C328 590 364 553 397 554 C434 555 459 590 441 612 Q439 613 435 614 C441 630 431 643 422 646 C420 664 412 680 398 694 Z" stroke="none"/>
+        <path fill="none" d="M398 694 C359 694 328 667 328 627 C328 590 364 553 397 554 C434 555 459 590 441 612 Q439 613 435 614 M407 594 C440 604 444 633 422 646 M395 629 C446 644 403 685 383 677"/>
+      </g>
+      <g id="holding-paw">
+        <path d="M597 762 C578 746 601 710 640 711 C693 712 718 775 695 826 C663 841 585 841 604 799 C591 794 587 775 597 762 Z"/>
+        <path fill="none" d="M597 762 Q606 756 627 753 M604 799 Q614 794 633 792"/>
+      </g>
+    </g>
+  </g>
+</svg>

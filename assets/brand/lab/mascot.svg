@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 712 1024" width="712" height="1024">
+  <title>Ferret Lab mascot holding a flask</title>
+  <g id="mascot" fill="#FFFFFF" stroke="#4B4199" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">
+    <g id="feet">
+      <path d="M165 876 Q168 906 176 925 C157 930 144 944 144 961 C144 984 171 992 217 992 C269 992 297 985 301 957 Q368 974 433 959 C436 985 462 994 511 994 C555 994 589 988 589 965 C589 948 577 935 559 930 Q568 908 571 885 Z"/>
+      <path fill="none" d="M176 925 Q185 923 193 925 M284 951 Q293 955 301 957 M433 959 Q443 956 451 952 M559 930 Q552 928 543 929"/>
+      <path fill="none" stroke-width="7.5" d="M168 984 Q164 970 172 958 M198 991 Q196 977 202 966 M536 993 Q537 979 531 969 M565 986 Q568 974 561 962"/>
+    </g>
+
+    <g id="lab-coat">
+      <path id="coat-and-sleeves" d="M208 476 C158 503 131 540 112 597 L159 709 L148 869 Q146 883 161 888 C203 905 273 914 321 915 Q335 916 338 904 Q342 886 343 861 Q345 890 348 906 Q350 917 364 917 C435 921 526 908 574 889 Q585 885 584 873 L579 770 L552 738 L655 707 C652 604 611 518 540 479 Z"/>
+      <g id="resting-paw">
+        <path d="M557 751 C547 791 546 813 565 820 C572 837 584 841 598 838 C635 833 648 798 648 750 Z"/>
+        <path fill="none" d="M565 820 Q576 817 580 804"/>
+      </g>
+      <path id="cuff" d="M552 722 Q608 727 655 707 L654 753 Q613 771 553 761 Z"/>
+      <path id="sleeve-seams" fill="none" d="M186 587 Q182 637 175 682 M545 598 Q551 656 552 722"/>
+      <path id="undershirt" fill="#E1D8FC" stroke="none" d="M289 507 H447 L362 627 Z"/>
+      <g id="buttons">
+        <circle cx="377" cy="689" r="12.5"/>
+        <circle cx="377" cy="761" r="12.5"/>
+      </g>
+      <g id="flask-pocket">
+        <path d="M437 700 H527 V767 Q527 796 499 796 H465 Q437 796 437 767 Z"/>
+        <g id="pocket-emblem" stroke-width="7">
+          <path d="M472 687 V725 L457 758 Q452 772 468 772 H497 Q512 772 507 758 L493 725 V687 Z"/>
+          <rect x="467" y="675" width="31" height="12" rx="5.5"/>
+          <path fill="#B49AF4" stroke="none" d="M475 742 H490 L498 761 Q499 764 495 764 H469 Q465 764 467 760 Z"/>
+          <circle stroke="none" cx="486" cy="752" r="3"/>
+        </g>
+      </g>
+    </g>
+
+    <g id="head">
+      <g id="ears">
+        <path stroke-width="11" d="M125 234 C87 174 80 66 154 66 Q201 66 247 104 M620 241 C667 174 665 69 599 69 Q554 69 506 107"/>
+        <path fill="#DBCEE6" stroke="#B7AAD3" d="M147 187 C123 118 140 79 205 127 M599 193 C630 125 612 80 548 130"/>
+      </g>
+      <path id="fur" stroke-width="11" d="M202 482 C133 448 101 384 101 309 C101 185 218 71 347 63 C356 44 376 28 399 28 C419 28 396 49 389 62 C422 39 461 41 428 67 C558 85 647 199 647 307 C647 388 605 451 542 482"/>
+      <path id="chin" d="M542 482 C514 495 480 504 451 510 Q443 512 428 532 Q368 544 302 530 Q289 511 281 509 C248 501 222 492 202 482"/>
+      <g id="whiskers" fill="none">
+        <path d="M196 393 Q136 385 80 428 M204 423 Q155 435 117 478"/>
+        <path d="M555 394 Q622 383 684 430 M548 424 Q601 437 638 482"/>
+      </g>
+      <g id="muzzle">
+        <path fill="none" d="M377 389 V408 C377 438 333 448 313 419 M377 408 C377 438 421 448 441 419"/>
+        <path fill="#EAC3DC" d="M343 348 C338 368 355 390 377 390 C398 390 414 368 410 348 Q377 331 343 348 Z"/>
+        <ellipse stroke="none" cx="384" cy="357" rx="10" ry="5"/>
+      </g>
+      <g id="safety-goggles">
+        <path id="strap" fill="#4B4199" stroke="none" d="M94 267 H151 V290 H94 Q89 290 89 285 V272 Q89 267 94 267 M598 267 H654 Q659 267 659 272 V285 Q659 290 654 290 H598 Z"/>
+        <path id="lens" fill="#E1D8FC" stroke-width="9.5" d="M145 283 C145 225 194 207 258 207 C303 207 331 216 375 216 C419 216 453 206 496 206 C560 206 603 229 603 283 C603 339 565 380 501 380 C447 380 418 340 377 340 C334 340 304 379 249 379 C184 379 145 338 145 283 Z"/>
+        <path id="reflection" fill="none" stroke="#FFFFFF" stroke-width="8" d="M189 245 Q204 232 225 230"/>
+      </g>
+      <g id="expression">
+        <path id="brows" fill="none" stroke-width="10" d="M237 256 Q255 245 272 255 M478 255 Q494 245 513 256"/>
+        <g id="eyes" stroke="none">
+          <g fill="#4B4199">
+            <ellipse cx="258" cy="315" rx="25.5" ry="33.5"/>
+            <ellipse cx="492" cy="315" rx="25.5" ry="33.5"/>
+          </g>
+          <path fill="#544C9F" d="M241 340 Q258 322 275 340 Q258 357 241 340 M475 340 Q492 322 509 340 Q492 357 475 340"/>
+          <circle cx="264" cy="301" r="10"/>
+          <circle cx="492" cy="301" r="10"/>
+        </g>
+      </g>
+    </g>
+
+    <g id="lapels" fill="none">
+      <path d="M202 482 L237 566 L281 571 L267 603 L348 647 M302 530 Q330 570 362 627"/>
+      <path d="M540 483 L489 571 L451 574 L463 605 L375 651 M428 532 Q391 580 362 627 C348 648 343 658 343 682 V861"/>
+    </g>
+
+    <g id="held-flask">
+      <path id="glass" d="M83 528 L84 631 L34 753 C23 781 36 801 63 801 L193 800 C222 800 234 779 222 753 L149 599 L148 528 Z"/>
+      <rect id="rim" x="70" y="508" width="91" height="25" rx="12.5"/>
+      <g id="solution" stroke="none">
+        <path fill="#B49AF4" d="M73 700 Q126 702 181 698 L208 756 C216 775 209 785 193 785 L64 786 C48 786 43 775 51 757 Z"/>
+        <circle fill="#B49AF4" cx="146" cy="675" r="8"/>
+        <circle cx="96" cy="725" r="5"/>
+        <circle cx="151" cy="727" r="8.5"/>
+        <circle cx="127" cy="754" r="7"/>
+      </g>
+    </g>
+    <g id="gripping-paw">
+      <path d="M123 617 C130 599 112 579 86 579 C56 579 33 605 33 637 C33 671 50 690 78 688 C103 687 121 674 120 654 Q133 635 123 617 Z"/>
+      <path fill="none" d="M123 617 Q113 613 94 613 M120 654 Q111 649 92 649"/>
+    </g>
+    <g id="floating-bubbles" fill="#E1D8FC" stroke="#8F70E4" stroke-width="6">
+      <circle cx="60" cy="475" r="17.5"/>
+      <circle cx="45" cy="394" r="15.5"/>
+    </g>
+  </g>
+</svg>
