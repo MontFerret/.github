@@ -48,9 +48,12 @@
         <ellipse stroke="none" cx="384" cy="357" rx="10" ry="5"/>
       </g>
       <g id="safety-goggles">
-        <path id="strap" fill="#4B4199" stroke="none" d="M94 267 H151 V290 H94 Q89 290 89 285 V272 Q89 267 94 267 M598 267 H654 Q659 267 659 272 V285 Q659 290 654 290 H598 Z"/>
-        <path id="lens" fill="#E1D8FC" stroke-width="9.5" d="M145 283 C145 225 194 207 258 207 C303 207 331 216 375 216 C419 216 453 206 496 206 C560 206 603 229 603 283 C603 339 565 380 501 380 C447 380 418 340 377 340 C334 340 304 379 249 379 C184 379 145 338 145 283 Z"/>
-        <path id="reflection" fill="none" stroke="#FFFFFF" stroke-width="8" d="M189 245 Q204 232 225 230"/>
+        <path id="strap" fill="#4B4199" stroke="none" d="M101 262 H141 V296 H101 Q93 296 93 288 V270 Q93 262 101 262 Z M649 262 H609 V296 H649 Q657 296 657 288 V270 Q657 262 649 262 Z"/>
+        <path id="side-clips" fill="#E1D8FC" stroke-width="9" d="M161 251 H137 Q124 251 124 263 V295 Q124 307 137 307 H161 Z M589 251 H613 Q626 251 626 263 V295 Q626 307 613 307 H589 Z"/>
+        <path id="goggle-frame" fill="#B49AF4" stroke-width="11" d="M145 272 Q145 196 230 196 H288 C333 196 339 218 375 218 C411 218 417 196 462 196 H520 Q605 196 605 272 V285 C605 348 577 380 501 380 C428 380 438 302 375 302 C312 302 322 380 249 380 C173 380 145 348 145 285 Z"/>
+        <path id="lenses" fill="#E1D8FC" stroke-width="6" d="M163 272 Q163 214 230 214 H288 C333 214 350 235 350 259 C350 287 332 287 312 321 C296 347 288 362 249 362 C185 362 163 337 163 285 Z M587 272 Q587 214 520 214 H462 C417 214 400 235 400 259 C400 287 418 287 438 321 C454 347 462 362 501 362 C565 362 587 337 587 285 Z"/>
+        <path id="bridge-highlight" fill="none" stroke="#E1D8FC" stroke-width="9" d="M364 237 Q375 240 386 237"/>
+        <path id="reflections" fill="none" stroke="#FFFFFF" stroke-width="10" d="M184 262 Q188 235 217 234 M421 257 Q424 236 453 234"/>
       </g>
       <g id="expression">
         <path id="brows" fill="none" stroke-width="10" d="M237 256 Q255 245 272 255 M478 255 Q494 245 513 256"/>

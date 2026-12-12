@@ -18,9 +18,12 @@
         <ellipse stroke="none" cx="350" cy="367" rx="10" ry="5"/>
       </g>
       <g id="safety-goggles">
-        <path id="strap" fill="#4B4199" stroke="none" d="M74 276 H125 V298 H74 Q68 298 68 292 V282 Q68 276 74 276 M565 276 H616 Q622 276 622 282 V292 Q622 298 616 298 H565 Z"/>
-        <path id="lens" fill="#E1D8FC" d="M118 297 C118 240 161 218 218 218 C272 218 299 226 344 226 C390 226 416 217 473 217 C533 217 571 246 571 297 C571 353 531 390 471 390 C415 390 384 350 343 350 C302 350 272 389 220 389 C161 389 118 352 118 297 Z"/>
-        <path id="reflection" fill="none" stroke="#FFFFFF" stroke-width="9" d="M163 255 Q179 243 201 240"/>
+        <path id="strap" fill="#4B4199" stroke="none" d="M76 272 H115 V306 H76 Q68 306 68 298 V280 Q68 272 76 272 Z M612 272 H573 V306 H612 Q620 306 620 298 V280 Q620 272 612 272 Z"/>
+        <path id="side-clips" fill="#E1D8FC" stroke-width="9" d="M135 261 H111 Q99 261 99 273 V305 Q99 317 111 317 H135 Z M553 261 H577 Q589 261 589 273 V305 Q589 317 577 317 H553 Z"/>
+        <path id="goggle-frame" fill="#B49AF4" stroke-width="11" d="M119 282 Q119 206 202 206 H259 C303 206 309 228 344 228 C379 228 385 206 429 206 H486 Q569 206 569 282 V295 C569 358 541 390 467 390 C396 390 406 312 344 312 C282 312 292 390 221 390 C147 390 119 358 119 295 Z"/>
+        <path id="lenses" fill="#E1D8FC" stroke-width="6" d="M137 282 Q137 224 202 224 H259 C303 224 320 245 320 269 C320 297 302 297 282 331 C267 357 259 372 221 372 C158 372 137 347 137 295 Z M551 282 Q551 224 486 224 H429 C385 224 368 245 368 269 C368 297 386 297 406 331 C421 357 429 372 467 372 C530 372 551 347 551 295 Z"/>
+        <path id="bridge-highlight" fill="none" stroke="#E1D8FC" stroke-width="9" d="M333 247 Q344 250 355 247"/>
+        <path id="reflections" fill="none" stroke="#FFFFFF" stroke-width="10" d="M157 272 Q161 245 190 244 M389 267 Q392 246 420 244"/>
       </g>
       <g id="expression">
         <path id="brows" fill="none" d="M207 267 Q224 256 242 266 M445 266 Q463 256 481 268"/>
