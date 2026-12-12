@@ -2,10 +2,11 @@
 
 ![Ferret Lab mascot, logo, clean and expressive heroes, and flask marks](previews/light-background.png)
 
-The seven SVGs are the editable masters. The [original concept sheet](reference/concept.png)
-sets the canonical poses, proportions and expressions. The [Ferret Core SVG](../ferret/logo.svg)
-and [Illustrator artwork](../ferret/logo.ai) establish the facial features and shared colors.
-The original 1280 × 853 PNG is preserved byte for byte.
+The seven SVGs are standalone Lab assets. Start any revision with the
+[shared design guide](../shared/README.md) and [neutral mascot](../shared/mascot-base.svg).
+The [original Lab sheet](reference/concept.png) supplies the product poses and
+story. Its 1280 × 853 PNG is preserved byte for byte. The four character
+refinements are proposed for maintainer review.
 
 ## Choose an asset
 
@@ -40,23 +41,23 @@ land on one lens. Use the clean hero by default.
 
 ![Canonical clean hero beside the expressive alternate](previews/heroes-variant-comparison.png)
 
-## Palette
+## Character fit and palette
 
-| Source | sRGB | Use |
-| --- | --- | --- |
-| Core | `#4B4199` | Outlines, straps, brows and eyes |
-| Core | `#544C9F` | Lower eye accents |
-| Core | `#FFFFFF` | Fur, coat, glass, highlights and icon flask |
-| Core | `#EAC3DC` | Nose and the alternate hero's tongue |
-| Core | `#DBCEE6`, `#B7AAD3` | Inner ears and their contours |
-| Lab | `#E1D8FC` | Lenses, clips, foam, badge, pale details and glyph bubbles |
-| Lab | `#B49AF4` | Goggle frame, liquid and suspended droplets |
-| Lab | `#8F70E4` | Icon tile, color glyph, badge liquid and bubble outlines |
+The [shared palette](../shared/README.md#choose-colors) defines the character
+colors and Lab accents. Keep the pale lenses, brighter violet rims and white
+reflections. The frame covers the mask area. A second mask outline would
+crowd the eyes.
 
-Core purple is lighter than the ink in the concept sheet. The illustrations
-pair it with Core's pink nose and small eye highlights. Smooth curves replace
-raster irregularities. The raised sleeve continues behind the rack, the rod
-reaches the liquid, and the badge flask has a simplified rim for small sizes.
+The logo, mascot and clean hero use the neutral eye spacing. Their eyes sit
+slightly lower within the head to clear the lens reflections. The logo keeps
+its open chin and has two whiskers on each side. The heroes shorten the lower
+left whisker to clear the rack. The expressive alternate also shifts the open
+eye with the tilted goggles.
+
+The scientist's coat extends the standing figure beyond the neutral proportions.
+A shorter hem and rounder feet keep the stance compact. Keep the raised sleeve
+behind the rack and the stirring rod in the solution. Preserve the playful
+variant's raised tuft, open mouth and foam.
 
 ## Editing and review
 
@@ -64,11 +65,12 @@ Edit the named groups in each standalone SVG. Keep the open lower outline
 of the logo and the opaque white fills inside the illustrations. The surrounding
 canvas is transparent. Export fresh PNGs from the masters after edits.
 
-- [Original concept, previous goggles and revised artwork](previews/comparison.png)
+- [Original concept, approved Lab and proposed refinements](previews/comparison.png)
+- [Core, shared master and Lab before and after](../shared/previews/harmonization-comparison.png)
 - [Light background](previews/light-background.png) and [dark background](previews/dark-background.png)
 - [Display sizes](previews/scale-comparison.png) at 100% zoom, including the logo at 32–256 px and both heroes at 320, 640 and 960 px
 - Transparent PNGs for the [mascot](previews/mascot.png), [clean hero](previews/hero.png), [expressive hero](previews/hero-funny.png), [logo](previews/logo.png) and [icon](previews/icon.png)
 
-The SVGs were rendered in Inkscape, librsvg and Chromium. The Core
-Illustrator file was inspected through its PDF artboards. Native Adobe
-Illustrator import and editing of the Lab SVGs remain unverified.
+The SVGs were rendered in Inkscape, librsvg and Chromium. Export the four
+character PNGs at twice their SVG canvas dimensions. Native Adobe Illustrator
+import and editing remain unverified.

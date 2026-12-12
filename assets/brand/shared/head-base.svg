@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="984" viewBox="-100 -50 1200 984">
+  <title>Ferret · neutral head</title>
+  <desc>Derived from mascot-base.svg. Edit the master and extract its head again.</desc>
+  <g id="ferret" fill="#FFFFFF" stroke="#4B4199" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <g id="head">
+      <g id="ears">
+        <path d="M51 346 Q11 263 11 187 C11 45 133 35 271 112 M953 344 Q989 260 989 188 C989 44 863 38 733 112"/>
+        <path fill="#DDD2EF" stroke="#B7A9DF" stroke-width="11" d="M95 253 C49 152 112 87 189 152 M909 253 C955 156 897 89 818 151"/>
+      </g>
+      <path stroke="none" d="M471 51 L610 59 L658 78 L520 90 Z"/>
+      <path id="fur" d="M471 56 C218 70 27 261 27 477 C27 717 238 873 505 873 C769 873 981 715 981 482 C981 282 816 113 658 75"/>
+      <path id="tuft" d="M471 56 C485 28 523 11 555 11 C576 11 555 40 543 56 C580 40 635 24 606 62 Q632 69 658 75"/>
+      <g id="facial-mask">
+        <path fill="#DCD3F2" stroke-width="13" d="M132 444 C132 352 213 284 302 284 C374 284 432 332 506 332 C577 332 637 284 710 284 C800 284 880 352 880 444 C880 533 811 585 726 585 C628 585 585 528 505 528 C425 528 382 585 284 585 C199 585 132 533 132 444 Z"/>
+      </g>
+      <g id="facial-features" stroke-width="13">
+        <path id="brows" fill="none" d="M270 374 Q299 367 329 374 M691 374 Q720 367 750 374"/>
+        <g id="eyes" stroke="none">
+          <ellipse fill="#4B4199" cx="308" cy="473" rx="42" ry="56"/>
+          <ellipse fill="#4B4199" cx="711" cy="473" rx="42" ry="56"/>
+          <ellipse fill="#544C9F" cx="308" cy="513" rx="26" ry="16"/>
+          <ellipse fill="#544C9F" cx="711" cy="513" rx="26" ry="16"/>
+          <circle cx="316" cy="451" r="16"/>
+          <circle cx="717" cy="451" r="16"/>
+        </g>
+        <g id="muzzle">
+          <path id="smile" fill="none" d="M505 601 V627 C505 688 430 702 396 646 M505 627 C505 688 580 702 614 646"/>
+          <path id="nose" fill="#EDC6E0" d="M448 543 Q505 513 562 543 C565 574 539 610 505 610 C471 610 445 574 448 543 Z"/>
+          <ellipse stroke="none" cx="515" cy="557" rx="18" ry="9"/>
+        </g>
+        <g id="whiskers" fill="none">
+          <path d="M196 608 C115 610 13 644 -45 701 M209 662 C139 674 55 728 14 790"/>
+          <path d="M814 608 C895 610 997 644 1055 701 M801 662 C871 674 955 728 996 790"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
