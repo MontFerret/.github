@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="5700" height="1820" viewBox="-133 -50 5700 1820">
+  <title>Open jacket · Ferret proportion studies A to D</title>
+  <desc>Baseline, moderate, taller and balanced bodies on one ground line. All four use the same neutral head.</desc>
+  <defs>
+    <g id="head">
+      <g id="ears">
+        <path d="M51 346 Q11 263 11 187 C11 45 133 35 271 112 M953 344 Q989 260 989 188 C989 44 863 38 733 112"/>
+        <path fill="#DDD2EF" stroke="#B7A9DF" stroke-width="11" d="M95 253 C49 152 112 87 189 152 M909 253 C955 156 897 89 818 151"/>
+      </g>
+      <path stroke="none" d="M471 51 L610 59 L658 78 L520 90 Z"/>
+      <path id="fur" d="M471 56 C218 70 27 261 27 477 C27 717 238 873 505 873 C769 873 981 715 981 482 C981 282 816 113 658 75"/>
+      <path id="tuft" d="M471 56 C485 28 523 11 555 11 C576 11 555 40 543 56 C580 40 635 24 606 62 Q632 69 658 75"/>
+      <g id="facial-mask">
+        <path fill="#DCD3F2" stroke-width="13" d="M132 444 C132 352 213 284 302 284 C374 284 432 332 506 332 C577 332 637 284 710 284 C800 284 880 352 880 444 C880 533 811 585 726 585 C628 585 585 528 505 528 C425 528 382 585 284 585 C199 585 132 533 132 444 Z"/>
+      </g>
+      <g id="facial-features" stroke-width="13">
+        <path id="brows" fill="none" d="M270 374 Q299 367 329 374 M691 374 Q720 367 750 374"/>
+        <g id="eyes" stroke="none">
+          <ellipse fill="#4B4199" cx="308" cy="473" rx="42" ry="56"/>
+          <ellipse fill="#4B4199" cx="711" cy="473" rx="42" ry="56"/>
+          <ellipse fill="#544C9F" cx="308" cy="513" rx="26" ry="16"/>
+          <ellipse fill="#544C9F" cx="711" cy="513" rx="26" ry="16"/>
+          <circle cx="316" cy="451" r="16"/>
+          <circle cx="717" cy="451" r="16"/>
+        </g>
+        <g id="muzzle">
+          <path id="smile" fill="none" d="M505 601 V627 C505 688 430 702 396 646 M505 627 C505 688 580 702 614 646"/>
+          <path id="nose" fill="#EDC6E0" d="M448 543 Q505 513 562 543 C565 574 539 610 505 610 C471 610 445 574 448 543 Z"/>
+          <ellipse stroke="none" cx="515" cy="557" rx="18" ry="9"/>
+        </g>
+        <g id="whiskers" fill="none">
+          <path d="M196 608 C115 610 13 644 -45 701 M209 662 C139 674 55 728 14 790"/>
+          <path d="M814 608 C895 610 997 644 1055 701 M801 662 C871 674 955 728 996 790"/>
+        </g>
+      </g>
+    </g>
+  </defs>
+  <g id="ferret" fill="#FFFFFF" stroke="#4B4199" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <g id="baseline" transform="translate(0 180)">
+      <g id="baseline-body">
+        <g id="baseline-torso">
+          <path d="M179 1422 C135 1387 125 1311 125 1239 C125 1100 172 950 210 850 Q249 747 500 747 Q751 747 790 850 C828 950 875 1100 875 1239 C875 1311 865 1387 821 1422"/>
+          <path stroke="none" d="M179 1405 H821 V1471 H179 Z"/>
+          <path fill="none" d="M361 1467 Q500 1490 639 1467"/>
+        </g>
+        <g id="baseline-feet">
+          <path d="M211 1428 C160 1406 124 1445 124 1473 C124 1515 172 1529 244 1529 C317 1529 361 1513 361 1467"/>
+          <path d="M789 1428 C840 1406 876 1445 876 1473 C876 1515 828 1529 756 1529 C683 1529 639 1513 639 1467"/>
+          <path fill="none" stroke-width="13" d="M159 1516 Q152 1491 170 1475 M206 1526 Q203 1500 215 1487 M794 1526 Q797 1500 785 1487 M841 1516 Q848 1491 830 1475"/>
+        </g>
+        <g id="baseline-jacket">
+          <path fill="#DDD2EF" stroke-width="17" d="M264 783 Q151 871 138 1080 Q102 1219 110 1302 Q112 1332 142 1340 Q258 1369 399 1369 Q426 1369 431 1343 L479 1053 L327 810 Z"/>
+          <path fill="#DDD2EF" stroke-width="17" d="M736 783 Q849 871 862 1080 Q898 1219 890 1302 Q888 1332 858 1340 Q742 1369 601 1369 Q574 1369 569 1343 L521 1053 L673 810 Z"/>
+          <g id="baseline-paws">
+            <path stroke="none" d="M52 1067 L206 1075 L201 1113 L48 1143 Z"/>
+            <path stroke="none" d="M948 1067 L794 1075 L799 1113 L952 1143 Z"/>
+            <path d="M49 1107 L49 1128"/>
+            <path d="M951 1107 L951 1128"/>
+            <path fill="none" stroke-width="17" d="M204 1105 L201 1111"/>
+            <path fill="none" stroke-width="17" d="M796 1105 L799 1111"/>
+            <path d="M49 1128 C49 1198 77 1251 141 1251 C178 1251 201 1235 202 1209 C230 1196 226 1144 201 1111"/>
+            <path d="M951 1128 C951 1198 923 1251 859 1251 C822 1251 799 1235 798 1209 C770 1196 774 1144 799 1111"/>
+            <path fill="none" stroke-width="13" d="M202 1209 Q183 1214 171 1195"/>
+            <path fill="none" stroke-width="13" d="M798 1209 Q817 1214 829 1195"/>
+          </g>
+          <g id="baseline-sleeves">
+            <path fill="#DDD2EF" stroke="none" d="M249 777 C104 843 36 995 36 1102 Q111 1132 218 1102 L235 992 L298 855 L286 758 Z"/>
+            <path fill="#DDD2EF" stroke="none" d="M751 777 C896 843 964 995 964 1102 Q889 1132 782 1102 L765 992 L702 855 L714 758 Z"/>
+            <path fill="none" stroke-width="17" d="M249 777 C104 843 36 995 36 1102 Q111 1132 218 1102 L235 992"/>
+            <path fill="none" stroke-width="17" d="M751 777 C896 843 964 995 964 1102 Q889 1132 782 1102 L765 992"/>
+            <path fill="none" stroke-width="22" d="M249 777 C104 843 36 995 36 1102"/>
+            <path fill="none" stroke-width="22" d="M751 777 C896 843 964 995 964 1102"/>
+            <path fill="none" stroke-width="13" d="M36 1049 Q115 1072 224 1052"/>
+            <path fill="none" stroke-width="13" d="M964 1049 Q885 1072 776 1052"/>
+          </g>
+          <g id="baseline-lapels">
+            <path fill="#FFFFFF" stroke-width="17" d="M266 812 L267 962 L346 966 L316 1012 L472 1121 L480 1054 L360 838 Z"/>
+            <path fill="#FFFFFF" stroke-width="17" d="M734 812 L733 962 L654 966 L684 1012 L528 1121 L520 1054 L640 838 Z"/>
+          </g>
+          <g id="baseline-buttons">
+            <circle fill="#FFFFFF" stroke-width="13" cx="607" cy="1180" r="15"/>
+            <circle fill="#FFFFFF" stroke-width="13" cx="607" cy="1290" r="15"/>
+          </g>
+        </g>
+      </g>
+      <use xlink:href="#head"/>
+    </g>
+
+    <g id="moderate" transform="translate(1425 70)">
+      <g id="moderate-body">
+        <g id="moderate-torso">
+          <path stroke="none" d="M243 790 C195 869 105 1140 105 1313 C105 1406 127 1474 172 1520 L176 1590 L824 1590 L828 1520 C873 1474 895 1406 895 1313 C895 1140 805 869 757 790 Z"/>
+          <path d="M243 790 C195 869 105 1140 105 1313 C105 1406 127 1474 172 1520 M828 1520 C873 1474 895 1406 895 1313 C895 1140 805 869 757 790" fill="none"/>
+        </g>
+        <g id="moderate-feet">
+          <path d="M218 1529 C149 1498 110 1546 110 1582 C110 1623 158 1639 231 1639 C309 1639 353 1617 353 1585"/>
+          <path d="M782 1529 C851 1498 890 1546 890 1582 C890 1623 842 1639 769 1639 C691 1639 647 1617 647 1585"/>
+          <path fill="none" stroke-width="13" d="M148 1625 Q143 1602 160 1586 M196 1636 Q193 1614 206 1599"/>
+          <path fill="none" stroke-width="13" d="M852 1625 Q857 1602 840 1586 M804 1636 Q807 1614 794 1599"/>
+          <path fill="none" d="M344 1583 Q500 1607 656 1583"/>
+        </g>
+        <g id="moderate-jacket">
+          <path fill="#DDD2EF" stroke-width="17" d="M254 785 Q155 851 105 1137 Q74 1272 93 1412 Q96 1435 122 1440 Q240 1467 391 1467 Q420 1467 424 1440 L479 1053 L325 798 Z"/>
+          <path fill="#DDD2EF" stroke-width="17" d="M746 785 Q845 851 895 1137 Q926 1272 907 1412 Q904 1435 878 1440 Q760 1467 609 1467 Q580 1467 576 1440 L521 1053 L675 798 Z"/>
+          <g id="moderate-paws">
+            <path stroke="none" d="M40 1133 L194 1122 L192 1176 L37 1206 Z"/>
+            <path stroke="none" d="M960 1133 L806 1122 L808 1176 L963 1206 Z"/>
+            <path d="M37 1154 L37 1191"/>
+            <path d="M963 1154 L963 1191"/>
+            <path fill="none" stroke-width="17" d="M197 1152 L193 1156"/>
+            <path fill="none" stroke-width="17" d="M803 1152 L807 1156"/>
+            <path d="M37 1191 C37 1265 71 1321 138 1321 C174 1321 201 1306 204 1278 C234 1263 228 1193 193 1156"/>
+            <path d="M963 1191 C963 1265 929 1321 862 1321 C826 1321 799 1306 796 1278 C766 1263 772 1193 807 1156"/>
+            <path fill="none" stroke-width="13" d="M204 1278 Q184 1286 167 1263"/>
+            <path fill="none" stroke-width="13" d="M796 1278 Q816 1286 833 1263"/>
+          </g>
+          <g id="moderate-sleeves">
+            <path fill="#DDD2EF" stroke="none" d="M267 765 C115 816 19 994 25 1155 Q108 1183 202 1157 L227 1010 L298 855 L286 758 Z"/>
+            <path fill="#DDD2EF" stroke="none" d="M733 765 C885 816 981 994 975 1155 Q892 1183 798 1157 L773 1010 L702 855 L714 758 Z"/>
+            <path fill="none" stroke-width="17" d="M267 765 C115 816 19 994 25 1155 Q108 1183 202 1157 L227 1010"/>
+            <path fill="none" stroke-width="17" d="M733 765 C885 816 981 994 975 1155 Q892 1183 798 1157 L773 1010"/>
+            <path fill="none" stroke-width="22" d="M267 765 C115 816 19 994 25 1155"/>
+            <path fill="none" stroke-width="22" d="M733 765 C885 816 981 994 975 1155"/>
+            <path fill="none" stroke-width="13" d="M26 1098 Q100 1126 211 1101"/>
+            <path fill="none" stroke-width="13" d="M974 1098 Q900 1126 789 1101"/>
+          </g>
+          <g id="moderate-lapels">
+            <path fill="#FFFFFF" stroke-width="17" d="M266 812 L267 962 L346 966 L316 1012 L472 1121 L480 1054 L360 838 Z"/>
+            <path fill="#FFFFFF" stroke-width="17" d="M734 812 L733 962 L654 966 L684 1012 L528 1121 L520 1054 L640 838 Z"/>
+          </g>
+          <g id="moderate-buttons">
+            <circle fill="#FFFFFF" stroke-width="13" cx="607" cy="1180" r="15"/>
+            <circle fill="#FFFFFF" stroke-width="13" cx="607" cy="1290" r="15"/>
+          </g>
+        </g>
+      </g>
+      <use xlink:href="#head"/>
+    </g>
+
+    <g id="taller" transform="translate(2850 0)">
+      <g id="taller-body">
+        <g id="taller-torso">
+          <path stroke="none" d="M265 776 C227 893 210 1055 184 1176 C161 1287 114 1334 114 1412 C114 1482 131 1533 176 1573 L180 1641 L820 1641 L824 1573 C869 1533 886 1482 886 1412 C886 1334 839 1287 816 1176 C790 1055 773 893 735 776 Z"/>
+          <path d="M265 776 C227 893 210 1055 184 1176 C161 1287 114 1334 114 1412 C114 1482 131 1533 176 1573 M824 1573 C869 1533 886 1482 886 1412 C886 1334 839 1287 816 1176 C790 1055 773 893 735 776" fill="none"/>
+        </g>
+        <g id="taller-feet">
+          <path d="M218 1580 C139 1551 92 1606 92 1645 C92 1690 142 1709 211 1709 C279 1709 339 1690 339 1636"/>
+          <path d="M782 1580 C861 1551 908 1606 908 1645 C908 1690 858 1709 789 1709 C721 1709 661 1690 661 1636"/>
+          <path fill="none" stroke-width="13" d="M132 1693 Q126 1665 144 1648 M180 1705 Q176 1681 190 1665"/>
+          <path fill="none" stroke-width="13" d="M868 1693 Q874 1665 856 1648 M820 1705 Q824 1681 810 1665"/>
+          <path fill="none" d="M330 1634 Q500 1662 670 1634"/>
+        </g>
+        <g id="taller-jacket">
+          <path fill="#DDD2EF" stroke-width="17" d="M265 777 Q227 910 199 1145 C168 1265 78 1313 104 1489 Q108 1507 145 1513 Q252 1533 392 1533 Q420 1533 422 1508 L479 1053 L325 803 Z"/>
+          <path fill="#DDD2EF" stroke-width="17" d="M735 777 Q773 910 801 1145 C832 1265 922 1313 896 1489 Q892 1507 855 1513 Q748 1533 608 1533 Q580 1533 578 1508 L521 1053 L675 803 Z"/>
+          <g id="taller-paws">
+            <path stroke="none" d="M-28 1152 L134 1171 L129 1209 L-24 1207 Z"/>
+            <path stroke="none" d="M1028 1152 L866 1171 L871 1209 L1024 1207 Z"/>
+            <path d="M-29 1187 L-29 1195"/>
+            <path d="M1029 1187 L1029 1195"/>
+            <path fill="none" stroke-width="17" d="M135 1199 L132 1204"/>
+            <path fill="none" stroke-width="17" d="M865 1199 L868 1204"/>
+            <path d="M-29 1195 C-41 1284 -14 1354 55 1361 C101 1366 130 1343 135 1319 C168 1299 166 1252 132 1204"/>
+            <path d="M1029 1195 C1041 1284 1014 1354 945 1361 C899 1366 870 1343 865 1319 C832 1299 834 1252 868 1204"/>
+            <path fill="none" stroke-width="13" d="M135 1319 Q110 1325 99 1298"/>
+            <path fill="none" stroke-width="13" d="M865 1319 Q890 1325 901 1298"/>
+          </g>
+          <g id="taller-sleeves">
+            <path fill="#DDD2EF" stroke="none" d="M263 759 C114 823 -29 1019 -39 1187 Q58 1226 141 1201 C148 1128 170 1084 226 1008 L298 855 L286 758 Z"/>
+            <path fill="#DDD2EF" stroke="none" d="M737 759 C886 823 1029 1019 1039 1187 Q942 1226 859 1201 C852 1128 830 1084 774 1008 L702 855 L714 758 Z"/>
+            <path fill="none" stroke-width="17" d="M263 759 C114 823 -29 1019 -39 1187 Q58 1226 141 1201 C148 1128 170 1084 226 1008"/>
+            <path fill="none" stroke-width="17" d="M737 759 C886 823 1029 1019 1039 1187 Q942 1226 859 1201 C852 1128 830 1084 774 1008"/>
+            <path fill="none" stroke-width="22" d="M263 759 C114 823 -29 1019 -39 1187"/>
+            <path fill="none" stroke-width="22" d="M737 759 C886 823 1029 1019 1039 1187"/>
+            <path fill="none" stroke-width="13" d="M-33 1130 Q38 1167 151 1145"/>
+            <path fill="none" stroke-width="13" d="M1033 1130 Q962 1167 849 1145"/>
+          </g>
+          <g id="taller-lapels">
+            <path fill="#FFFFFF" stroke-width="17" d="M266 812 L267 962 L346 966 L316 1012 L472 1121 L480 1054 L360 838 Z"/>
+            <path fill="#FFFFFF" stroke-width="17" d="M734 812 L733 962 L654 966 L684 1012 L528 1121 L520 1054 L640 838 Z"/>
+          </g>
+          <g id="taller-buttons">
+            <circle fill="#FFFFFF" stroke-width="13" cx="607" cy="1180" r="15"/>
+            <circle fill="#FFFFFF" stroke-width="13" cx="607" cy="1290" r="15"/>
+          </g>
+        </g>
+      </g>
+      <use xlink:href="#head"/>
+    </g>
+
+    <g id="balanced" transform="translate(4275 42)">
+      <g id="balanced-body">
+        <g id="balanced-torso">
+          <path stroke="none" d="M240 796 C193 906 147 1007 111 1124 C84 1212 80 1290 80 1366 C80 1437 105 1501 157 1540 L161 1613 L839 1613 L843 1540 C895 1501 920 1437 920 1366 C920 1290 916 1212 889 1124 C853 1007 807 906 760 796 Z"/>
+          <path d="M240 796 C193 906 147 1007 111 1124 C84 1212 80 1290 80 1366 C80 1437 105 1501 157 1540 M843 1540 C895 1501 920 1437 920 1366 C920 1290 916 1212 889 1124 C853 1007 807 906 760 796" fill="none"/>
+        </g>
+        <g id="balanced-feet">
+          <path d="M211 1550 C133 1514 74 1564 74 1602 C74 1647 137 1667 218 1667 C294 1667 344 1647 344 1608"/>
+          <path d="M789 1550 C867 1514 926 1564 926 1602 C926 1647 863 1667 782 1667 C706 1667 656 1647 656 1608"/>
+          <path fill="none" stroke-width="13" d="M118 1650 Q114 1627 133 1607 M170 1663 Q165 1638 182 1622"/>
+          <path fill="none" stroke-width="13" d="M882 1650 Q886 1627 867 1607 M830 1663 Q835 1638 818 1622"/>
+          <path fill="none" d="M335 1606 Q500 1632 665 1606"/>
+        </g>
+        <g id="balanced-jacket">
+          <path fill="#DDD2EF" stroke-width="17" d="M250 780 Q148 940 92 1130 C56 1251 49 1353 69 1423 Q76 1455 106 1459 Q232 1493 396 1493 Q421 1493 425 1462 L479 1053 L327 810 Z"/>
+          <path fill="#DDD2EF" stroke-width="17" d="M750 780 Q852 940 908 1130 C944 1251 951 1353 931 1423 Q924 1455 894 1459 Q768 1493 604 1493 Q579 1493 575 1462 L521 1053 L673 810 Z"/>
+          <g id="balanced-paws">
+            <path stroke="none" d="M18 1207 L160 1091 L177 1132 L110 1263 L54 1256 Z"/>
+            <path stroke="none" d="M982 1207 L840 1091 L823 1132 L890 1263 L946 1256 Z"/>
+            <path d="M31 1230 Q41 1245 52 1254"/>
+            <path d="M969 1230 Q959 1245 948 1254"/>
+            <path fill="none" stroke-width="17" d="M178 1127 L174 1131"/>
+            <path fill="none" stroke-width="17" d="M822 1127 L826 1131"/>
+            <path d="M52 1254 C108 1305 206 1315 228 1254 C269 1210 236 1143 174 1131"/>
+            <path d="M948 1254 C892 1305 794 1315 772 1254 C731 1210 764 1143 826 1131"/>
+            <path fill="none" stroke-width="13" d="M228 1254 Q198 1267 179 1241"/>
+            <path fill="none" stroke-width="13" d="M772 1254 Q802 1267 821 1241"/>
+          </g>
+          <g id="balanced-sleeves">
+            <path fill="#DDD2EF" stroke="none" d="M286 745 C93 809 -7 967 -7 1110 Q-7 1189 27 1244 Q91 1171 193 1123 Q186 1075 222 991 L298 855 L286 758 Z"/>
+            <path fill="#DDD2EF" stroke="none" d="M714 745 C907 809 1007 967 1007 1110 Q1007 1189 973 1244 Q909 1171 807 1123 Q814 1075 778 991 L702 855 L714 758 Z"/>
+            <path fill="none" stroke-width="17" d="M286 745 C93 809 -7 967 -7 1110 Q-7 1189 27 1244 Q91 1171 193 1123 Q186 1075 222 991"/>
+            <path fill="none" stroke-width="17" d="M714 745 C907 809 1007 967 1007 1110 Q1007 1189 973 1244 Q909 1171 807 1123 Q814 1075 778 991"/>
+            <path fill="none" stroke-width="22" d="M286 745 C93 809 -7 967 -7 1110 Q-7 1189 27 1244"/>
+            <path fill="none" stroke-width="22" d="M714 745 C907 809 1007 967 1007 1110 Q1007 1189 973 1244"/>
+            <path fill="none" stroke-width="13" d="M7 1183 Q93 1104 190 1072"/>
+            <path fill="none" stroke-width="13" d="M993 1183 Q907 1104 810 1072"/>
+          </g>
+          <g id="balanced-lapels">
+            <path fill="#FFFFFF" stroke-width="17" d="M266 812 L267 962 L346 966 L316 1012 L472 1121 L480 1054 L360 838 Z"/>
+            <path fill="#FFFFFF" stroke-width="17" d="M734 812 L733 962 L654 966 L684 1012 L528 1121 L520 1054 L640 838 Z"/>
+          </g>
+          <g id="balanced-buttons">
+            <circle fill="#FFFFFF" stroke-width="13" cx="607" cy="1180" r="15"/>
+            <circle fill="#FFFFFF" stroke-width="13" cx="607" cy="1290" r="15"/>
+          </g>
+        </g>
+      </g>
+      <use xlink:href="#head"/>
+    </g>
+  </g>
+</svg>

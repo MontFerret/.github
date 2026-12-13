@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1101" height="1470" viewBox="-240 -13 367 490">
+  <title>Ferret · Artist-led interpretation · application</title>
+  <g id="character" stroke="#4B4199" stroke-linejoin="round" stroke-linecap="round">
+    <g id="body">
+      <g id="stance">
+        <g id="tail">
+          <path fill="#DCD3F2" stroke-width="4.4" d="M-31 389 C-96 457 -123 381 -213 437 C-230 449 -224 451 -207 447 C-130 428 -86 505 -12 431Z"/>
+        </g>
+        <g id="feet">
+          <g transform="translate(-26 457) scale(0.95 0.95)">
+            <path fill="#DCD3F2" stroke-width="4.4" d="M-11 -30 Q-14 -17 -23 -15 C-37 -11 -35 1 -23 3 Q-8 6 11 2 Q23 0 19 -17 L15 -29"/>
+            <path fill="none" stroke-width="2.6" d="M-22 2 Q-23 -4 -18 -7 M-11 3 Q-12 -3 -8 -5"/>
+          </g>
+          <g transform="translate(61 457) scale(-0.95 0.95)">
+            <path fill="#DCD3F2" stroke-width="4.4" d="M-11 -30 Q-14 -17 -23 -15 C-37 -11 -35 1 -23 3 Q-8 6 11 2 Q23 0 19 -17 L15 -29"/>
+            <path fill="none" stroke-width="2.6" d="M-22 2 Q-23 -4 -18 -7 M-11 3 Q-12 -3 -8 -5"/>
+          </g>
+        </g>
+        <g id="torso">
+          <path fill="#DCD3F2" stroke-width="4.4" d="M-48 113 C-23 159 -65 190 -50 252 C-34 321 -66 348 -53 408 C-46 456 57 458 83 430 C122 385 64 318 56 254 C50 205 29 169 48 113"/>
+          <path fill="#FFFFFF" stroke="none" d="M-45 105 C-8 170 -51 203 -28 256 C-1 318 -33 350 -21 396 C-12 433 60 429 54 379 C49 335 12 282 24 215 Q15 160 46 105Z"/>
+          <path fill="none" stroke-width="3.4" d="M-42 351 Q-22 375 -27 419 M68 352 Q41 376 51 423"/>
+        </g>
+        <g id="forelegs">
+          <path fill="#DCD3F2" stroke-width="3.4" d="M-44 178 Q-76 217 -67 270 L-37 261 Q-44 228 -18 225"/>
+          <g transform="scale(-1 1)">
+            <path fill="#DCD3F2" stroke-width="3.4" d="M-44 178 Q-76 217 -67 270 L-37 261 Q-44 228 -18 225"/>
+          </g>
+        </g>
+        <g id="neckerchief" transform="translate(0 152) scale(-0.821 1)">
+          <path fill="#EDC6E0" stroke-width="3.4" d="M-56 0 Q-64 -3 -60 19 Q-31 41 0 46 Q31 41 58 17 Q63 -1 56 0 Q0 22 -56 0Z"/>
+          <path fill="#EDC6E0" stroke-width="3.4" d="M-55 8 Q-82 -10 -101 7 Q-87 23 -65 20 Q-88 28 -81 56 Q-56 45 -53 21Z"/>
+          <path fill="#EDC6E0" stroke-width="3.4" d="M-64 6 Q-46 0 -48 17 Q-51 29 -64 25 Q-75 13 -64 6Z"/>
+          <path fill="none" stroke-width="2.6" d="M-31 23 Q-6 33 20 27"/>
+        </g>
+        <g id="reading" transform="translate(0 220) scale(0.88)">
+          <g id="field-book">
+            <path fill="#FFFFFF" stroke-width="3.4" d="M-63 -6 Q-33 -16 0 7 Q26 -14 63 -6 L64 71 L-64 71Z"/>
+            <path fill="#B7A9DF" stroke-width="3.4" d="M-69 0 Q-30 -5 0 12 Q31 -6 69 0 L69 75 Q37 70 5 86 Q0 89 -5 86 Q-32 71 -69 75Z"/>
+            <path fill="none" stroke-width="2.6" d="M-4 12 V86 M4 12 V86"/>
+            <path fill="#EDC6E0" stroke-width="3" d="M16 81 L17 103 L24 97 L31 99 L30 76Z"/>
+            <path fill="#FFFFFF" stroke="none" d="M-28 25 Q-27 36 -15 39 Q-27 40 -28 53 Q-31 41 -40 38 Q-31 36 -28 25Z"/>
+          </g>
+          <g id="paws">
+            <path fill="#DCD3F2" stroke-width="3.4" d="M-80 38 Q-77 23 -59 24 Q-43 25 -46 37 Q-39 43 -45 51 C-43 68 -66 72 -76 60 Q-85 49 -80 38"/>
+            <path fill="none" stroke-width="2.6" d="M-46 37 Q-50 35 -56 36 M-45 51 Q-48 48 -55 49"/>
+            <g transform="scale(-1 1)">
+              <path fill="#DCD3F2" stroke-width="3.4" d="M-80 38 Q-77 23 -59 24 Q-43 25 -46 37 Q-39 43 -45 51 C-43 68 -66 72 -76 60 Q-85 49 -80 38"/>
+              <path fill="none" stroke-width="2.6" d="M-46 37 Q-50 35 -56 36 M-45 51 Q-48 48 -55 49"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="head">
+      <g id="ears">
+        <path fill="#DCD3F2" stroke-width="4.4" d="M-83 73 C-105 61 -103 29 -86 28 C-75 27 -69 37 -66 48 L-68 74Z"/>
+        <path fill="#B7A9DF" stroke="none" d="M-79 65 Q-93 55 -89 43 Q-85 36 -73 51Z"/>
+        <g transform="scale(-1 1)">
+          <path fill="#DCD3F2" stroke-width="4.4" d="M-83 73 C-105 61 -103 29 -86 28 C-75 27 -69 37 -66 48 L-68 74Z"/>
+          <path fill="#B7A9DF" stroke="none" d="M-79 65 Q-93 55 -89 43 Q-85 36 -73 51Z"/>
+        </g>
+      </g>
+      <g id="coat">
+        <path fill="#DCD3F2" stroke="none" d="M-85 70 C-78 36 -50 13 0 13 C46 13 76 32 85 70 Q90 94 48 113 Q0 100 -48 113 Q-90 94 -85 70Z"/>
+        <path fill="#FFFFFF" stroke="none" d="M0 14 C-24 14 -37 17 -51 26 C-6 34 -6 70 -24 83 C-34 92 -54 96 -61 104 Q-24 135 0 144 Q24 135 61 104 C54 96 35 94 23 83 C5 66 9 34 51 26 Q30 14 0 14Z"/>
+        <path fill="none" stroke-width="4.4" d="M-85 70 C-78 36 -50 13 0 13 C46 13 76 32 85 70 Q90 94 48 113 M-48 113 Q-90 94 -85 70"/>
+      </g>
+      <g id="eyes">
+        <g transform="translate(-40 75)">
+          <ellipse fill="#4B4199" stroke="none" cx="0" cy="0" rx="9" ry="10"/>
+          <ellipse fill="#544C9F" stroke="none" cx="0" cy="6.6" rx="5.49" ry="2.8"/>
+          <ellipse fill="#FFFFFF" stroke="none" cx="2.07" cy="-4" rx="3.33" ry="3.33"/>
+        </g>
+        <g transform="translate(40 75)">
+          <ellipse fill="#4B4199" stroke="none" cx="0" cy="0" rx="9" ry="10"/>
+          <ellipse fill="#544C9F" stroke="none" cx="0" cy="6.6" rx="5.49" ry="2.8"/>
+          <ellipse fill="#FFFFFF" stroke="none" cx="2.07" cy="-4" rx="3.33" ry="3.33"/>
+        </g>
+      </g>
+      <g id="muzzle">
+        <path fill="#4B4199" stroke="none" d="M-18 95 C-22 84 22 84 18 95 C16 103 6 109 0 109 C-7 109 -17 103 -18 95Z"/>
+        <ellipse fill="#EDC6E0" stroke="none" cx="4" cy="93" rx="6" ry="2.4"/>
+        <path fill="none" stroke-width="3" d="M-16 114 Q-6 122 0 115 Q6 122 16 113"/>
+      </g>
+      <g id="whiskers">
+        <path fill="none" stroke-width="2.8" d="M-36 96 Q-65 79 -109 85 M-32 101 Q-74 91 -99 104"/>
+        <g transform="scale(-1 1)">
+          <path fill="none" stroke-width="2.8" d="M-36 96 Q-65 79 -109 85 M-32 101 Q-74 91 -99 104"/>
+        </g>
+      </g>
+      <path fill="none" stroke-width="2.6" d="M-21 129 Q0 142 18 129"/>
+    </g>
+  </g>
+</svg>

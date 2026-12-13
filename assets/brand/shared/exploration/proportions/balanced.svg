@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1778" viewBox="-100 -50 1200 1778">
+  <title>Ferret proportion study D · Balanced</title>
+  <desc>Exploratory body with the neutral Ferret head at 1,000 units. Soles at y = 1678.</desc>
+  <g id="ferret" fill="#FFFFFF" stroke="#4B4199" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <g id="body">
+      <g id="torso">
+        <path stroke="none" d="M240 796 C193 906 147 1007 111 1124 C84 1212 80 1290 80 1366 C80 1437 105 1501 157 1540 L161 1613 L839 1613 L843 1540 C895 1501 920 1437 920 1366 C920 1290 916 1212 889 1124 C853 1007 807 906 760 796 Z"/>
+        <path d="M240 796 C193 906 147 1007 111 1124 C84 1212 80 1290 80 1366 C80 1437 105 1501 157 1540 M843 1540 C895 1501 920 1437 920 1366 C920 1290 916 1212 889 1124 C853 1007 807 906 760 796" fill="none"/>
+      </g>
+      <g id="feet">
+        <path d="M211 1550 C133 1514 74 1564 74 1602 C74 1647 137 1667 218 1667 C294 1667 344 1647 344 1608"/>
+        <path d="M789 1550 C867 1514 926 1564 926 1602 C926 1647 863 1667 782 1667 C706 1667 656 1647 656 1608"/>
+        <path fill="none" stroke-width="13" d="M118 1650 Q114 1627 133 1607 M170 1663 Q165 1638 182 1622"/>
+        <path fill="none" stroke-width="13" d="M882 1650 Q886 1627 867 1607 M830 1663 Q835 1638 818 1622"/>
+        <path fill="none" d="M335 1606 Q500 1632 665 1606"/>
+      </g>
+      <g id="arms">
+        <path stroke="none" d="M282 756 L285 988 L210 1216 L153 1275 L85 1270 L52 1249 L18 1153 L19 1041 L104 884 Z"/>
+        <path stroke="none" d="M718 756 L715 988 L790 1216 L847 1275 L915 1270 L948 1249 L982 1153 L981 1041 L896 884 Z"/>
+        <path d="M282 752 C104 813 3 979 3 1118 C3 1178 18 1223 52 1254"/>
+        <path d="M718 752 C896 813 997 979 997 1118 C997 1178 982 1223 948 1254"/>
+        <path fill="none" stroke-width="17" d="M212 990 Q174 1071 187 1137"/>
+        <path fill="none" stroke-width="17" d="M788 990 Q826 1071 813 1137"/>
+      </g>
+      <g id="paws">
+        <path d="M52 1254 C108 1305 206 1315 228 1254 C269 1210 236 1143 174 1131"/>
+        <path d="M948 1254 C892 1305 794 1315 772 1254 C731 1210 764 1143 826 1131"/>
+        <path fill="none" stroke-width="13" d="M228 1254 Q198 1267 179 1241"/>
+        <path fill="none" stroke-width="13" d="M772 1254 Q802 1267 821 1241"/>
+      </g>
+    </g>
+
+    <g id="head">
+      <g id="ears">
+        <path d="M51 346 Q11 263 11 187 C11 45 133 35 271 112 M953 344 Q989 260 989 188 C989 44 863 38 733 112"/>
+        <path fill="#DDD2EF" stroke="#B7A9DF" stroke-width="11" d="M95 253 C49 152 112 87 189 152 M909 253 C955 156 897 89 818 151"/>
+      </g>
+      <path stroke="none" d="M471 51 L610 59 L658 78 L520 90 Z"/>
+      <path id="fur" d="M471 56 C218 70 27 261 27 477 C27 717 238 873 505 873 C769 873 981 715 981 482 C981 282 816 113 658 75"/>
+      <path id="tuft" d="M471 56 C485 28 523 11 555 11 C576 11 555 40 543 56 C580 40 635 24 606 62 Q632 69 658 75"/>
+      <g id="facial-mask">
+        <path fill="#DCD3F2" stroke-width="13" d="M132 444 C132 352 213 284 302 284 C374 284 432 332 506 332 C577 332 637 284 710 284 C800 284 880 352 880 444 C880 533 811 585 726 585 C628 585 585 528 505 528 C425 528 382 585 284 585 C199 585 132 533 132 444 Z"/>
+      </g>
+      <g id="facial-features" stroke-width="13">
+        <path id="brows" fill="none" d="M270 374 Q299 367 329 374 M691 374 Q720 367 750 374"/>
+        <g id="eyes" stroke="none">
+          <ellipse fill="#4B4199" cx="308" cy="473" rx="42" ry="56"/>
+          <ellipse fill="#4B4199" cx="711" cy="473" rx="42" ry="56"/>
+          <ellipse fill="#544C9F" cx="308" cy="513" rx="26" ry="16"/>
+          <ellipse fill="#544C9F" cx="711" cy="513" rx="26" ry="16"/>
+          <circle cx="316" cy="451" r="16"/>
+          <circle cx="717" cy="451" r="16"/>
+        </g>
+        <g id="muzzle">
+          <path id="smile" fill="none" d="M505 601 V627 C505 688 430 702 396 646 M505 627 C505 688 580 702 614 646"/>
+          <path id="nose" fill="#EDC6E0" d="M448 543 Q505 513 562 543 C565 574 539 610 505 610 C471 610 445 574 448 543 Z"/>
+          <ellipse stroke="none" cx="515" cy="557" rx="18" ry="9"/>
+        </g>
+        <g id="whiskers" fill="none">
+          <path d="M196 608 C115 610 13 644 -45 701 M209 662 C139 674 55 728 14 790"/>
+          <path d="M814 608 C895 610 997 644 1055 701 M801 662 C871 674 955 728 996 790"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

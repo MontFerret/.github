@@ -2,39 +2,38 @@
   <title>Ferret Lab head with a flask badge</title>
   <g id="lab-logo" fill="#FFFFFF" stroke="#4B4199" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
     <g id="head">
-      <g id="ears">
-        <path stroke-width="12" d="M105 229 C63 141 74 63 137 63 Q181 63 228 98 M592 240 C639 158 632 76 566 76 Q525 76 478 108"/>
-        <path fill="#DBCEE6" stroke="#B7AAD3" stroke-width="8.5" d="M134 189 C104 119 121 80 183 123 M565 192 C594 118 572 97 517 132"/>
+      <g id="ears" stroke-width="12.1">
+        <path d="M97.1 219.3 Q75.1 173.7 75.1 131.8 C75.1 53.8 142.2 48.2 218.1 90.6 M593.1 218.2 Q613 172 613 132.4 C613 53.2 543.6 49.9 472.1 90.6"/>
+        <path fill="#DDD2EF" stroke="#B7A9DF" stroke-width="6.0" d="M121.2 168.2 C95.9 112.6 130.6 76.8 172.9 112.6 M569 168.2 C594.2 114.8 562.4 78 518.9 112"/>
       </g>
-      <path id="cheeks" stroke="none" d="M178 490 C285 542 452 539 558 454 V408 H178 Z"/>
-      <path id="fur" stroke-width="12" d="M178 490 C110 458 78 390 78 312 C78 179 189 77 323 67 C334 46 354 31 377 31 C399 31 381 51 366 68 C399 46 434 47 406 74 C534 96 612 196 612 312 C612 367 594 413 558 454"/>
-      <g id="whiskers" fill="none">
-        <path d="M167 402 Q100 392 42 438 M173 433 Q115 448 81 492"/>
-        <path d="M525 402 Q593 393 648 439"/>
+      <path id="cheeks" stroke="none" d="M178 490 C285 542 452 539 552 451 V408 H178 Z"/>
+      <path id="fur" stroke-width="12.1" d="M178 490 C108 451 80 388 80 297 C80 170 189 69 328 60 C336 44 356 35 374 35 C385 35 374 51 368 60 C388 51 418 42 402 63 C527 87 609 181 609 297 C609 365 592 412 552 451"/>
+      <g id="whiskers" transform="translate(0 15)" stroke-width="7.1" fill="none">
+        <path d="M173.8 375.4 C129.2 376.5 73.1 395.2 41.2 426.6 M180.9 405.1 C142.4 411.7 96.2 441.4 73.7 475.5"/>
+        <path d="M513.7 375.4 C558.2 376.5 614.4 395.2 646.2 426.6 M506.6 405.1 C545 411.7 589 437 611 462"/>
       </g>
-      <g id="muzzle">
-        <path fill="none" d="M343 399 V419 C343 450 299 455 281 428 M343 419 C343 450 387 455 405 428"/>
-        <path fill="#EAC3DC" d="M310 359 C304 379 323 400 343 400 C365 400 381 379 375 359 Q343 342 310 359 Z"/>
-        <ellipse stroke="none" cx="350" cy="367" rx="10" ry="5"/>
+      <g id="muzzle" stroke-width="7.1">
+        <path id="smile" fill="none" d="M343.8 367.6 V381.9 C343.8 415.4 302.5 423.1 283.8 392.3 M343.8 381.9 C343.8 415.4 385 423.1 403.7 392.3"/>
+        <path id="nose" fill="#EDC6E0" d="M312.4 335.6 Q343.8 319.1 375.1 335.6 C376.8 352.7 362.4 372.5 343.8 372.5 C325.1 372.5 310.8 352.7 312.4 335.6 Z"/>
+        <ellipse stroke="none" cx="347" cy="343.4" rx="9.9" ry="5"/>
       </g>
-      <g id="safety-goggles">
+      <g id="safety-goggles" transform="translate(0 -15)">
         <path id="strap" fill="#4B4199" stroke="none" d="M76 272 H115 V306 H76 Q68 306 68 298 V280 Q68 272 76 272 Z M612 272 H573 V306 H612 Q620 306 620 298 V280 Q620 272 612 272 Z"/>
-        <path id="side-clips" fill="#E1D8FC" stroke-width="9" d="M135 261 H111 Q99 261 99 273 V305 Q99 317 111 317 H135 Z M553 261 H577 Q589 261 589 273 V305 Q589 317 577 317 H553 Z"/>
-        <path id="goggle-frame" fill="#B49AF4" stroke-width="11" d="M119 282 Q119 206 202 206 H259 C303 206 309 228 344 228 C379 228 385 206 429 206 H486 Q569 206 569 282 V295 C569 358 541 390 467 390 C396 390 406 312 344 312 C282 312 292 390 221 390 C147 390 119 358 119 295 Z"/>
+        <path id="side-clips" fill="#E1D8FC" stroke-width="7.1" d="M135 261 H111 Q99 261 99 273 V305 Q99 317 111 317 H135 Z M553 261 H577 Q589 261 589 273 V305 Q589 317 577 317 H553 Z"/>
+        <path id="goggle-frame" fill="#B49AF4" stroke-width="9.4" d="M119 282 Q119 206 202 206 H259 C303 206 309 228 344 228 C379 228 385 206 429 206 H486 Q569 206 569 282 V295 C569 358 541 390 467 390 C396 390 406 312 344 312 C282 312 292 390 221 390 C147 390 119 358 119 295 Z"/>
         <path id="lenses" fill="#E1D8FC" stroke-width="6" d="M137 282 Q137 224 202 224 H259 C303 224 320 245 320 269 C320 297 302 297 282 331 C267 357 259 372 221 372 C158 372 137 347 137 295 Z M551 282 Q551 224 486 224 H429 C385 224 368 245 368 269 C368 297 386 297 406 331 C421 357 429 372 467 372 C530 372 551 347 551 295 Z"/>
-        <path id="bridge-highlight" fill="none" stroke="#E1D8FC" stroke-width="9" d="M333 247 Q344 250 355 247"/>
-        <path id="reflections" fill="none" stroke="#FFFFFF" stroke-width="10" d="M157 272 Q161 245 190 244 M389 267 Q392 246 420 244"/>
+        <path id="bridge-highlight" fill="none" stroke="#E1D8FC" stroke-width="7.1" d="M333 247 Q344 250 355 247"/>
+        <path id="reflections" fill="none" stroke="#FFFFFF" stroke-width="7.1" d="M157 272 Q161 245 190 244 M389 267 Q392 246 420 244"/>
       </g>
       <g id="expression">
-        <path id="brows" fill="none" d="M207 267 Q224 256 242 266 M445 266 Q463 256 481 268"/>
+        <path id="brows" stroke-width="7.1" fill="none" d="M212.5 242.7 Q228.4 238.8 244.9 242.7 M444.1 242.7 Q460 238.8 476.5 242.7"/>
         <g id="eyes" stroke="none">
-          <g fill="#4B4199">
-            <ellipse cx="228" cy="325" rx="25.5" ry="33.5"/>
-            <ellipse cx="459.5" cy="325" rx="25.5" ry="33.5"/>
-          </g>
-          <path fill="#544C9F" d="M211 350 Q228 332 245 350 Q228 367 211 350 M442.5 350 Q459.5 332 476.5 350 Q459.5 367 442.5 350"/>
-          <circle cx="234" cy="311" r="10"/>
-          <circle cx="459.5" cy="311" r="10"/>
+          <ellipse fill="#4B4199" cx="233.2" cy="297.1" rx="23.1" ry="30.8"/>
+          <ellipse fill="#4B4199" cx="454.8" cy="297.1" rx="23.1" ry="30.8"/>
+          <ellipse fill="#544C9F" cx="233.2" cy="319.1" rx="14.3" ry="8.8"/>
+          <ellipse fill="#544C9F" cx="454.8" cy="319.1" rx="14.3" ry="8.8"/>
+          <circle cx="237.6" cy="285.1" r="8.8"/>
+          <circle cx="458.1" cy="285.1" r="8.8"/>
         </g>
       </g>
     </g>

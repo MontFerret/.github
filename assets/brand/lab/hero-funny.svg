@@ -4,48 +4,48 @@
     <path id="workbench" d="M28 835 H932" stroke-width="10"/>
     <g id="scientist">
       <g id="lab-coat">
-        <path id="torso" d="M319 835 L330 719 L318 522 L688 520 C757 545 802 634 812 702 L832 762 L783 835 Z"/>
-        <path id="raised-sleeve" d="M398 694 C377 733 342 766 309 766 C264 766 261 750 261 706 V651 C261 604 268 570 322 538"/>
-        <path id="sleeve-fold" fill="none" d="M283 632 Q308 607 337 597"/>
-        <path id="lapel" fill="none" d="M718 545 L668 645"/>
-        <path id="lowered-sleeve" fill="none" d="M663 716 L716 690 M691 834 Q729 828 754 812"/>
+        <path id="torso" stroke-width="13" d="M319 835 Q319 784 330 719 L318 522 L688 520 C759 544 805 627 812 702 L832 762 L783 835 Z"/>
+        <path id="raised-sleeve" stroke-width="12" d="M398 694 C378 732 341 766 306 766 C269 766 259 749 259 706 V651 C259 603 271 563 322 538"/>
+        <path id="sleeve-fold" stroke-width="8.3" fill="none" d="M283 632 Q308 607 337 597"/>
+        <path id="lapel" stroke-width="8.3" fill="none" d="M718 545 L668 645"/>
+        <path id="lowered-sleeve" stroke-width="8.3" fill="none" d="M663 716 L716 690 M691 834 Q729 828 754 812"/>
       </g>
 
       <g id="head">
-        <g id="ears">
-          <path stroke-width="12" d="M242 254 C197 163 212 69 287 69 Q331 69 383 109 M805 265 C864 159 843 72 775 72 Q729 72 680 109"/>
-          <path fill="#DBCEE6" stroke="#B7AAD3" d="M273 211 C244 129 263 85 338 134 M782 193 C812 125 789 93 738 117"/>
+        <g id="ears" stroke-width="14.0">
+          <path d="M240.4 244.1 Q215 191.3 215 142.9 C215 52.6 292.6 46.3 380.4 95.2 M814.1 242.8 Q837 189.4 837 143.6 C837 52 756.9 48.2 674.2 95.2"/>
+          <path fill="#DDD2EF" stroke="#B7A9DF" stroke-width="7.0" d="M268.4 184.9 C239.2 120.7 279.2 79.3 328.2 120.7 M786.1 184.9 C815.4 123.2 778.5 80.6 728.2 120"/>
         </g>
-        <path id="fur" stroke-width="12" d="M354 549 C265 518 221 437 221 344 C221 196 347 83 485 70 C480 36 504 13 513 32 Q519 49 528 59 C546 27 597 7 578 41 L558 70 C600 43 645 53 599 76 C724 88 834 207 834 340 C834 432 793 504 718 545"/>
-        <path id="chin" d="M718 545 Q682 564 617 572 Q608 573 593 594 Q536 602 465 582"/>
-        <g id="whiskers" fill="none">
-          <path d="M317 443 Q244 431 185 482 M325 475 Q266 489 231 528"/>
-          <path d="M732 444 Q808 432 872 484 M723 477 Q783 493 821 538"/>
+        <path id="fur" stroke-width="14.0" d="M354 549 C266 508 221 434 221 335 C221 185 345 76 485 66 C480 36 504 13 513 32 Q519 49 528 59 C546 27 597 7 578 41 L558 66 C600 43 645 53 599 70 C733 91 832 202 832 335 C832 425 796 505 718 545"/>
+        <path id="chin" stroke-width="10.8" d="M718 545 C667 571 595 588 531 588 Q491 588 461 582"/>
+        <g id="whiskers" stroke-width="8.3" fill="none">
+          <path d="M319 442 C269 443 216 457 180 488 M335 476 C290 484 254 497 230 525"/>
+          <path d="M727 431 C778 432 837 452 872 485 M717 465 C762 473 807 503 833 538"/>
         </g>
-        <g id="muzzle">
+        <g id="muzzle" stroke-width="8.3" transform="translate(0 -9)">
           <path fill="#4B4199" d="M484 480 C490 548 556 548 562 480 L523 461 Z"/>
-          <path fill="#EAC3DC" stroke="none" d="M497 507 Q523 486 549 507 Q523 543 497 507 Z"/>
+          <path fill="#EDC6E0" stroke="none" d="M497 507 Q523 486 549 507 Q523 543 497 507 Z"/>
           <path d="M452 466 C471 496 523 491 523 457 C523 491 575 496 594 466 L569 441 H477 Z" stroke="none"/>
           <path fill="none" d="M523 436 V457 C523 491 471 496 452 466 M523 457 C523 491 575 496 594 466"/>
-          <path fill="#EAC3DC" d="M486 393 C480 414 498 438 523 438 C547 438 565 414 558 393 Q523 374 486 393 Z"/>
+          <path fill="#EDC6E0" d="M486 393 C480 414 498 438 523 438 C547 438 565 414 558 393 Q523 374 486 393 Z"/>
           <ellipse stroke="none" cx="531" cy="402" rx="11" ry="5.5"/>
         </g>
-        <g id="safety-goggles" transform="translate(0 -12) rotate(-4 526 320)">
+        <g id="safety-goggles" transform="translate(0 -21) rotate(-4 526 320)">
           <path id="strap" fill="#4B4199" stroke="none" d="M218 298 H263 V336 H218 Q209 336 209 327 V307 Q209 298 218 298 Z M838 298 H789 V336 H838 Q847 336 847 327 V307 Q847 298 838 298 Z"/>
-          <path id="side-clips" fill="#E1D8FC" stroke-width="10" d="M286 286 H258 Q244 286 244 299 V335 Q244 348 258 348 H286 Z M766 286 H794 Q808 286 808 299 V335 Q808 348 794 348 H766 Z"/>
-          <path id="goggle-frame" fill="#B49AF4" stroke-width="12" d="M267 309 Q267 224 363 224 H428 C479 224 486 249 526 249 C566 249 573 224 624 224 H689 Q785 224 785 309 V324 C785 394 753 430 667 430 C586 430 597 342 526 342 C455 342 466 430 385 430 C299 430 267 394 267 324 Z"/>
+          <path id="side-clips" fill="#E1D8FC" stroke-width="8.3" d="M286 286 H258 Q244 286 244 299 V335 Q244 348 258 348 H286 Z M766 286 H794 Q808 286 808 299 V335 Q808 348 794 348 H766 Z"/>
+          <path id="goggle-frame" fill="#B49AF4" stroke-width="10.8" d="M267 309 Q267 224 363 224 H428 C479 224 486 249 526 249 C566 249 573 224 624 224 H689 Q785 224 785 309 V324 C785 394 753 430 667 430 C586 430 597 342 526 342 C455 342 466 430 385 430 C299 430 267 394 267 324 Z"/>
           <path id="lenses" fill="#E1D8FC" stroke-width="7" d="M288 309 Q288 244 363 244 H428 C479 244 498 268 498 295 C498 326 478 326 455 364 C437 393 428 409 385 409 C312 409 288 382 288 324 Z M764 309 Q764 244 689 244 H624 C573 244 554 268 554 295 C554 326 574 326 597 364 C615 393 624 409 667 409 C740 409 764 382 764 324 Z"/>
-          <path id="bridge-highlight" fill="none" stroke="#E1D8FC" stroke-width="10" d="M513 270 Q526 273 539 270"/>
-          <path id="reflections" fill="none" stroke="#FFFFFF" stroke-width="11" d="M311 298 Q316 268 349 267 M578 292 Q581 269 613 267"/>
+          <path id="bridge-highlight" fill="none" stroke="#E1D8FC" stroke-width="8.3" d="M513 270 Q526 273 539 270"/>
+          <path id="reflections" fill="none" stroke="#FFFFFF" stroke-width="8.3" d="M311 298 Q316 268 349 267 M578 292 Q581 269 613 267"/>
         </g>
-        <g id="expression">
-          <path id="brows" fill="none" stroke-width="11" d="M373 284 Q390 263 414 274 M618 273 Q638 257 656 262"/>
+        <g id="expression" transform="translate(0 -9)">
+          <path id="brows" fill="none" stroke-width="8.3" d="M373 284 Q390 263 414 274 M618 273 Q638 257 656 262"/>
           <g id="open-eye" stroke="none">
-            <ellipse fill="#4B4199" cx="404" cy="346" rx="30" ry="39"/>
-            <path fill="#544C9F" d="M384 375 Q404 354 424 375 Q404 395 384 375"/>
-            <circle cx="412" cy="330" r="12"/>
+            <ellipse fill="#4B4199" cx="404" cy="346" rx="27" ry="36"/>
+            <ellipse fill="#544C9F" cx="404" cy="372" rx="16.5" ry="10"/>
+            <circle cx="412" cy="332" r="10"/>
           </g>
-          <path id="wink" fill="none" stroke-width="15" d="M672 299 Q650 309 627 327 Q656 331 681 342"/>
+          <path id="wink" fill="none" stroke-width="12" d="M672 299 Q650 309 627 327 Q656 331 681 342"/>
         </g>
         <g id="foam-on-goggles">
           <path fill="#E1D8FC" d="M619 190 C619 165 641 149 658 151 C652 80 754 58 764 145 C816 147 827 230 770 230 C732 230 762 310 718 310 C672 310 719 223 667 228 C641 231 619 215 619 190 Z"/>
@@ -59,7 +59,7 @@
       <path d="M863 89 L890 55 M880 136 L925 127 M877 184 L905 199"/>
     </g>
 
-    <g id="test-tube-rack">
+    <g id="test-tube-rack" stroke-width="10.8">
       <g id="frame">
         <path stroke-width="10" d="M63 649 V804 M279 649 V804"/>
         <path fill="#E1D8FC" d="M50 835 V809 Q50 803 56 803 H284 Q290 803 290 809 V835 Z"/>
@@ -74,10 +74,10 @@
         <rect x="182" y="545" width="70" height="19" rx="9.5"/>
         <path fill="#B49AF4" stroke="none" d="M202 632 H232 V770 A15 15 0 0 1 202 770 Z"/>
       </g>
-      <path id="front-rail" stroke-width="13" d="M50 664 H291"/>
+      <path id="front-rail" stroke-width="10.8" d="M50 664 H291"/>
     </g>
 
-    <g id="round-bottom-flask">
+    <g id="round-bottom-flask" stroke-width="10.8">
       <path id="flask-glass" d="M812 583 V689 C778 699 757 731 757 767 C757 802 783 835 812 835 H862 C890 835 917 802 917 767 C917 730 895 699 864 689 V583 Z"/>
       <rect id="flask-rim" x="802" y="571" width="72" height="19" rx="9.5"/>
       <g id="flask-solution" stroke="none">
@@ -90,7 +90,7 @@
     </g>
 
     <g id="mixing">
-      <path id="beaker-glass" d="M450 645 C499 642 569 642 608 646 C622 648 625 660 610 670 V817 C610 839 591 851 522 851 C455 851 435 840 435 817 V681"/>
+      <path id="beaker-glass" stroke-width="10.8" d="M450 645 C499 642 569 642 608 646 C622 648 625 660 610 670 V817 C610 839 591 851 522 851 C455 851 435 840 435 817 V681"/>
       <g id="beaker-solution" stroke="none">
         <path fill="#B49AF4" d="M449 666 L459 647 H596 V816 Q596 837 522 837 Q449 837 449 816 Z"/>
         <circle cx="487" cy="763" r="7"/>
@@ -107,13 +107,13 @@
           <circle cx="628" cy="632" r="9"/>
         </g>
       </g>
-      <g id="stirring-paw">
+      <g id="stirring-paw" stroke-width="10.8">
         <path d="M398 694 C359 694 328 667 328 627 C328 590 364 553 397 554 C434 555 459 590 441 612 Q439 613 435 614 C441 630 431 643 422 646 C420 664 412 680 398 694 Z" stroke="none"/>
         <path fill="none" d="M398 694 C359 694 328 667 328 627 C328 590 364 553 397 554 C434 555 459 590 441 612 Q439 613 435 614 M407 594 C440 604 444 633 422 646 M395 629 C446 644 403 685 383 677"/>
       </g>
-      <g id="holding-paw">
+      <g id="holding-paw" stroke-width="10.8">
         <path d="M597 762 C578 746 601 710 640 711 C693 712 718 775 695 826 C663 841 585 841 604 799 C591 794 587 775 597 762 Z"/>
-        <path fill="none" d="M597 762 Q606 756 627 753 M604 799 Q614 794 633 792"/>
+        <path fill="none" stroke-width="8.3" d="M597 762 Q606 756 627 753 M604 799 Q614 794 633 792"/>
       </g>
     </g>
     <g id="floating-bubbles" fill="#E1D8FC" stroke="#8F70E4" stroke-width="7">
