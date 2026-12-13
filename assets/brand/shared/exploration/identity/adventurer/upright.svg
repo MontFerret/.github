@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="1539" viewBox="-260 -13 392 513">
+  <title>Ferret · The clever adventurer · upright</title>
+  <g id="character" stroke="#4B4199" stroke-linejoin="round" stroke-linecap="round">
+    <g id="body">
+      <g id="stance">
+        <g id="tail">
+          <path fill="#B7A9DF" stroke-width="4.4" d="M-51 390 C-118 459 -182 386 -240 421 Q-251 429 -234 431 C-162 431 -127 515 -38 434Z"/>
+        </g>
+        <g id="feet">
+          <g transform="translate(-53 477) scale(1.02 1.02)">
+            <path fill="#B7A9DF" stroke-width="4.4" d="M-11 -30 Q-14 -17 -23 -15 C-37 -11 -35 1 -23 3 Q-8 6 11 2 Q23 0 19 -17 L15 -29"/>
+            <path fill="none" stroke-width="2.6" d="M-22 2 Q-23 -4 -18 -7 M-11 3 Q-12 -3 -8 -5"/>
+          </g>
+          <g transform="translate(42 476) scale(-1.12 1.12)">
+            <path fill="#B7A9DF" stroke-width="4.4" d="M-11 -30 Q-14 -17 -23 -15 C-37 -11 -35 1 -23 3 Q-8 6 11 2 Q23 0 19 -17 L15 -29"/>
+            <path fill="none" stroke-width="2.6" d="M-22 2 Q-23 -4 -18 -7 M-11 3 Q-12 -3 -8 -5"/>
+          </g>
+        </g>
+        <g id="torso">
+          <path fill="#B7A9DF" stroke-width="4.4" d="M-51 120 C-30 175 -65 185 -64 238 C-63 280 -62 302 -78 356 C-91 397 -88 441 -68 453 C-35 469 29 466 61 452 C94 436 84 385 73 350 C46 265 76 245 57 200 C46 173 42 147 51 120"/>
+          <path fill="#FFFFFF" stroke="none" d="M-45 113 C-27 145 -29 174 -35 236 C-39 260 -45 310 -44 374 C-51 454 49 456 43 400 C39 346 43 285 35 235 Q27 155 45 113Z"/>
+          <path fill="none" stroke-width="3.4" d="M-65 367 Q-39 389 -47 435 M60 374 Q40 402 44 432"/>
+        </g>
+        <g id="forepaws">
+          <path fill="#B7A9DF" stroke-width="3.4" d="M-56 197 C-71 217 -82 249 -66 283 Q-61 302 -44 305 C-27 309 -17 295 -25 285 Q-15 275 -33 266 Q-37 253 -33 235"/>
+          <path fill="none" stroke-width="2.6" d="M-25 285 Q-29 288 -36 281 M-48 304 Q-55 298 -53 290"/>
+          <path fill="#B7A9DF" stroke-width="3.4" d="M57 199 Q79 252 65 300 C60 317 42 324 31 315 Q22 309 28 299 Q19 288 36 279 Q42 259 35 235"/>
+          <path fill="none" stroke-width="2.6" d="M28 299 Q34 301 39 294 M51 317 Q57 314 56 305"/>
+        </g>
+      </g>
+    </g>
+    <g id="head">
+      <g id="ears">
+        <path fill="#DCD3F2" stroke-width="4.4" d="M-88 58 C-105 39 -101 8 -79 12 Q-64 15 -57 37 L-81 65Z"/>
+        <path fill="#EDC6E0" stroke-width="2.6" stroke="#B7A9DF" d="M-87 43 Q-92 20 -74 29 L-69 45"/>
+        <g transform="scale(-1 1)">
+          <path fill="#DCD3F2" stroke-width="4.4" d="M-88 58 C-105 39 -101 8 -79 12 Q-64 15 -57 37 L-81 65Z"/>
+          <path fill="#EDC6E0" stroke-width="2.6" stroke="#B7A9DF" d="M-87 43 Q-92 20 -74 29 L-69 45"/>
+        </g>
+      </g>
+      <g id="coat">
+        <path fill="#B7A9DF" stroke="none" d="M-87 75 Q-85 23 -17 15 Q-5 3 15 2 L8 13 Q34 4 42 8 L32 18 Q82 30 87 74 Q88 83 95 89 L83 90 L89 99 Q70 102 51 120 Q0 133 -51 120 Q-70 102 -89 99 L-83 90 L-95 89 Q-88 82 -87 75"/>
+        <path fill="#DCD3F2" stroke="none" d="M-82 72 Q-70 28 -18 40 Q-6 43 0 55 Q15 27 52 42 Q75 50 83 73 L63 88 H-65Z"/>
+        <path fill="#FFFFFF" stroke="none" d="M-81 95 C-76 72 -59 44 -32 57 Q-8 68 0 80 Q12 65 29 57 C58 44 78 68 81 95 Q64 106 41 124 Q5 174 -41 124 Q-64 106 -81 95Z"/>
+        <path fill="none" stroke-width="4.4" d="M-87 75 Q-85 23 -17 15 Q-5 3 15 2 L8 13 Q34 4 42 8 L32 18 Q82 30 87 74 Q88 83 95 89 L83 90 L89 99 Q70 102 51 120 M-51 120 Q-70 102 -89 99 L-83 90 L-95 89 Q-88 82 -87 75"/>
+      </g>
+      <g id="brows">
+        <path fill="none" stroke-width="3.5" d="M-57 48 Q-47 49 -33 55 M29 52 Q42 42 54 44"/>
+      </g>
+      <g id="eyes">
+        <g transform="translate(-40 78) rotate(-15)">
+          <ellipse fill="#4B4199" stroke="none" cx="0" cy="0" rx="8.7" ry="11.7"/>
+          <ellipse fill="#544C9F" stroke="none" cx="0" cy="7.72" rx="5.31" ry="3.28"/>
+          <ellipse fill="#FFFFFF" stroke="none" cx="2" cy="-4.68" rx="3.22" ry="3.22"/>
+        </g>
+        <g transform="translate(40 77) rotate(4)">
+          <ellipse fill="#4B4199" stroke="none" cx="0" cy="0" rx="8.7" ry="11.7"/>
+          <ellipse fill="#544C9F" stroke="none" cx="0" cy="7.72" rx="5.31" ry="3.28"/>
+          <ellipse fill="#FFFFFF" stroke="none" cx="2" cy="-4.68" rx="3.22" ry="3.22"/>
+        </g>
+      </g>
+      <g id="muzzle">
+        <path fill="none" stroke-width="2.6" d="M-17 83 C-17 91 -22 95 -26 100"/>
+        <g transform="scale(-1 1)">
+          <path fill="none" stroke-width="2.6" d="M-17 83 C-17 91 -22 95 -26 100"/>
+        </g>
+        <path fill="none" stroke-width="2.6" d="M0 117 L0 122 Q-11 130 -18 122 M0 122 Q15 136 28 111"/>
+        <g id="nose" transform="translate(0 107) scale(1.12)">
+          <path fill="#4B4199" stroke-width="2.8" d="M-14 -3 C-14 -10 14 -10 14 -3 C14 2 6 10 0 10 C-6 10 -14 2 -14 -3Z"/>
+          <ellipse fill="#EDC6E0" stroke="none" cx="2" cy="-3.6" rx="4.7" ry="1.9"/>
+        </g>
+      </g>
+      <g id="whiskers">
+        <path fill="none" stroke-width="2.6" d="M-38 106 Q-75 104 -111 114 M-34 114 Q-73 113 -88 129"/>
+        <g transform="scale(-1 1)">
+          <path fill="none" stroke-width="2.6" d="M-38 106 Q-75 104 -111 114 M-34 114 Q-73 113 -88 129"/>
+        </g>
+      </g>
+      <path fill="none" stroke-width="2.6" d="M-22 148 Q0 161 22 148"/>
+    </g>
+  </g>
+</svg>

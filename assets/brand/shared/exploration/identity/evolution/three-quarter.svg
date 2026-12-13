@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1164" height="1287" viewBox="-250 -14 388 429">
+  <title>Ferret · Controlled evolution · three-quarter</title>
+  <g id="character" stroke="#4B4199" stroke-linejoin="round" stroke-linecap="round">
+    <g id="body">
+      <g id="tail">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-56 329 C-137 371 -179 349 -221 298 C-236 279 -240 292 -232 318 C-213 390 -129 416 -53 376Z"/>
+        <path fill="#DCD3F2" stroke="none" d="M-192 328 Q-206 320 -220 303 C-236 278 -235 300 -230 316 Q-223 342 -201 361 Q-208 339 -192 328"/>
+      </g>
+      <g id="hind-paws">
+        <g transform="translate(30 386) scale(-1 1)">
+          <path fill="#FFFFFF" stroke-width="4.4" d="M-11 -30 Q-14 -17 -23 -15 C-37 -11 -35 1 -23 3 Q-8 6 11 2 Q23 0 19 -17 L15 -29"/>
+          <path fill="none" stroke-width="2.6" d="M-22 2 Q-23 -4 -18 -7 M-11 3 Q-12 -3 -8 -5"/>
+        </g>
+        <g transform="translate(-48 393) scale(-1.1 1.1)">
+          <path fill="#FFFFFF" stroke-width="4.4" d="M-11 -30 Q-14 -17 -23 -15 C-37 -11 -35 1 -23 3 Q-8 6 11 2 Q23 0 19 -17 L15 -29"/>
+          <path fill="none" stroke-width="2.6" d="M-22 2 Q-23 -4 -18 -7 M-11 3 Q-12 -3 -8 -5"/>
+        </g>
+      </g>
+      <g id="far-forepaw">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M35 182 C74 202 69 231 92 248 C111 264 91 288 69 277 Q39 256 32 254Z"/>
+        <path fill="none" stroke-width="2.6" d="M98 256 Q86 256 84 265 M94 274 Q86 267 79 275"/>
+      </g>
+      <g id="torso">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-60 113 C-39 161 -76 189 -72 236 C-70 270 -106 294 -99 345 C-94 390 -51 383 -20 379 C14 375 43 390 58 353 C75 314 55 272 55 243 Q59 169 37 137"/>
+        <path fill="none" stroke-width="3.4" d="M-81 303 C-48 279 -22 326 -49 368"/>
+      </g>
+      <g id="near-forepaw">
+        <path fill="#FFFFFF" stroke-width="3.4" d="M-41 202 Q-57 257 -6 283 C11 292 27 282 24 271 C33 263 23 251 12 249 Q-2 237 -3 212"/>
+        <path fill="none" stroke-width="2.6" d="M24 271 Q17 274 11 265 M4 286 Q-4 281 -3 274"/>
+      </g>
+    </g>
+    <g id="head">
+      <g id="far-ear">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M35 32 C67 -9 96 27 72 61Z"/>
+      </g>
+      <g id="coat">
+        <path fill="#FFFFFF" stroke="none" d="M-74 101 C-100 39 -44 8 12 12 Q22 2 37 4 L32 13 Q53 9 45 19 C69 27 84 55 83 82 Q101 90 99 102 C95 130 62 149 35 145 Q-4 139 -21 131 Q-59 124 -74 101Z"/>
+        <path fill="none" stroke-width="4.4" d="M-74 101 C-100 39 -44 8 12 12 Q22 2 37 4 L32 13 Q53 9 45 19 C69 27 84 55 83 82 Q101 90 99 102 C95 130 62 149 35 145  Q26 144 19 142 M-58 115 Q-70 110 -74 101"/>
+        <path fill="#DCD3F2" stroke="none" d="M-53 70 C-48 49 -19 40 3 44 C27 48 37 81 15 92 C-10 105 -51 98 -53 70Z"/>
+        <path fill="#DCD3F2" stroke="none" d="M59 81 C56 62 66 47 75 57 Q81 66 81 83 Q69 97 59 81Z"/>
+      </g>
+      <g id="near-ear">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-76 69 C-97 57 -102 19 -76 18 C-58 17 -49 29 -49 46"/>
+        <path fill="#DDD2EF" stroke-width="2.6" stroke="#B7A9DF" d="M-77 53 C-92 33 -70 21 -62 41"/>
+      </g>
+      <g id="eyes">
+        <g transform="translate(1 76)">
+          <ellipse fill="#4B4199" stroke="none" cx="0" cy="0" rx="9.8" ry="12"/>
+          <ellipse fill="#544C9F" stroke="none" cx="0" cy="7.92" rx="5.98" ry="3.36"/>
+          <ellipse fill="#FFFFFF" stroke="none" cx="2.25" cy="-4.8" rx="3.63" ry="3.63"/>
+        </g>
+        <g transform="translate(71 73)">
+          <ellipse fill="#4B4199" stroke="none" cx="0" cy="0" rx="6.9" ry="11.5"/>
+          <ellipse fill="#544C9F" stroke="none" cx="0" cy="7.59" rx="4.21" ry="3.22"/>
+          <ellipse fill="#FFFFFF" stroke="none" cx="1.59" cy="-4.6" rx="2.55" ry="2.55"/>
+        </g>
+        <path fill="none" stroke-width="2.6" d="M-11 57 Q-4 52 5 53 M61 54 Q66 51 70 53"/>
+      </g>
+      <g id="muzzle">
+        <path fill="none" stroke-width="2.6" d="M38 83 Q36 92 27 98 M71 115 Q59 130 40 116 M71 115 Q76 127 87 115 M71 115 L71 106"/>
+        <g id="nose" transform="translate(71 99) rotate(-8)">
+          <path fill="#EDC6E0" stroke-width="2.8" d="M-14 -3 C-14 -10 14 -10 14 -3 C14 2 6 10 0 10 C-6 10 -14 2 -14 -3Z"/>
+          <ellipse fill="#FFFFFF" stroke="none" cx="2" cy="-3.6" rx="4.7" ry="1.9"/>
+        </g>
+      </g>
+      <g id="whiskers">
+        <path fill="none" stroke-width="2.6" d="M19 103 Q-32 94 -84 107 M17 111 Q-31 109 -74 136 M89 100 Q104 93 119 95 M89 107 Q108 105 116 112"/>
+      </g>
+    </g>
+  </g>
+</svg>

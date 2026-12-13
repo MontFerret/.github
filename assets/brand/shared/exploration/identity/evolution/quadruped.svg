@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1860" height="759" viewBox="-488 12 620 253">
+  <title>Ferret · Controlled evolution · quadruped</title>
+  <g id="character" stroke="#4B4199" stroke-linejoin="round" stroke-linecap="round">
+    <g id="body">
+      <g id="tail">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-266 135 Q-335 144 -379 98 C-403 71 -417 32 -461 34 Q-472 34 -464 45 C-411 97 -430 184 -272 199Z"/>
+        <path fill="#DCD3F2" stroke="none" d="M-412 67 Q-433 36 -460 36 Q-470 35 -461 45 Q-442 67 -434 88 Q-430 73 -412 67Z"/>
+      </g>
+      <g id="hind-paws">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-185 154 L-131 199 Q-99 204 -113 223 L-213 221Z"/>
+      </g>
+      <g id="far-forepaw">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-61 157 Q25 153 63 201 C94 203 100 238 78 238 L-44 230Z"/>
+        <path fill="none" stroke-width="2.6" d="M78 238 Q81 227 74 224 M64 237 Q67 225 60 224"/>
+      </g>
+      <g id="torso">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-48 103 C-105 116 -171 15 -267 84 C-319 126 -319 220 -246 232 Q-129 238 -12 227 Q35 190 49 175Z"/>
+        <path fill="#FFFFFF" stroke-width="3.4" d="M-261 131 Q-204 111 -196 180 Q-189 208 -154 213 C-129 219 -143 240 -160 238 Q-215 236 -246 232"/>
+        <path fill="none" stroke-width="2.6" d="M-156 237 Q-155 228 -161 226 M-169 238 Q-166 228 -175 226"/>
+      </g>
+      <g id="near-forepaw">
+        <path fill="#FFFFFF" stroke-width="3.4" d="M-115 186 Q-119 235 -47 241 C-7 245 36 248 40 234 Q44 218 18 214 L-16 210"/>
+        <path fill="none" stroke-width="2.6" d="M28 242 Q33 230 23 227 M13 244 Q17 231 9 228"/>
+      </g>
+    </g>
+    <g id="head" transform="translate(0 60) rotate(10 0 80)">
+      <g id="far-ear">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M35 32 C67 -9 96 27 72 61Z"/>
+      </g>
+      <g id="coat">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-74 101 C-100 39 -44 8 12 12 Q22 2 37 4 L32 13 Q53 9 45 19 C69 27 84 55 83 82 Q101 90 99 102 C95 130 62 149 35 145 Q-4 139 -21 131 Q-59 124 -74 101Z"/>
+        <path fill="#DCD3F2" stroke="none" d="M-53 70 C-48 49 -19 40 3 44 C27 48 37 81 15 92 C-10 105 -51 98 -53 70Z"/>
+        <path fill="#DCD3F2" stroke="none" d="M59 81 C56 62 66 47 75 57 Q81 66 81 83 Q69 97 59 81Z"/>
+      </g>
+      <g id="near-ear">
+        <path fill="#FFFFFF" stroke-width="4.4" d="M-76 69 C-97 57 -102 19 -76 18 C-58 17 -49 29 -49 46"/>
+        <path fill="#DDD2EF" stroke-width="2.6" stroke="#B7A9DF" d="M-77 53 C-92 33 -70 21 -62 41"/>
+      </g>
+      <g id="eyes">
+        <path fill="none" stroke-width="4" d="M-15 78 Q-1 94 15 77 M60 75 Q72 88 78 72"/>
+        <path fill="none" stroke-width="2.6" d="M-11 61 Q-4 58 6 61"/>
+      </g>
+      <g id="muzzle">
+        <path fill="none" stroke-width="2.6" d="M38 83 Q36 92 27 98 M71 115 Q59 130 40 116 M71 115 Q76 127 87 115 M71 115 L71 106"/>
+        <g id="nose" transform="translate(71 99) rotate(-8)">
+          <path fill="#EDC6E0" stroke-width="2.8" d="M-14 -3 C-14 -10 14 -10 14 -3 C14 2 6 10 0 10 C-6 10 -14 2 -14 -3Z"/>
+          <ellipse fill="#FFFFFF" stroke="none" cx="2" cy="-3.6" rx="4.7" ry="1.9"/>
+        </g>
+      </g>
+      <g id="whiskers">
+        <path fill="none" stroke-width="2.6" d="M19 103 Q-32 94 -84 107 M17 111 Q-31 109 -74 136 M89 100 Q104 93 119 95 M89 107 Q108 105 116 112"/>
+      </g>
+    </g>
+  </g>
+</svg>
